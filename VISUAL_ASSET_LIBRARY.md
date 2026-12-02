@@ -55,13 +55,22 @@ Semua aset dibuat di **Google Flow** lalu diunduh ke lokal agar bisa dipakai ula
 
 | ID | Lokasi | Suasana / Pencahayaan | Status | File Lokal |
 |---|---|---|---|---|
-| ENV-TERAS-01_WideOut | Teras & halaman depan rumah Cileungsi 2010–2014 (wide keluar ke pagar & motor bebek) | Pagi hangat 90s cel, ubin bermotif, meja laptop 2012 + mug | **APPROVED** (di `03 Environments` Flow) | `assets/03-environments/ENV-TERAS-01_WideOut.png` |
-| ENV-TERAS-02_TableCorner | Sudut meja teras Cileungsi (medium close-up laptop 2012, buku spiral, kopi) | Konsistensi 1:1 dengan `ENV-TERAS-01` | **GENERATED** *(di `Semua media` Flow sbg `Empty wooden porch table setup`; rapikan ke `03 Environments` di rumah)* | `assets/03-environments/ENV-TERAS-02_TableCorner.png` |
-| ENV-TERAS-03_GateYard | Gerbang depan & motor bebek 2012 menghadap gang Cileungsi | Turunan dari `ENV-TERAS-01` | **PENDING (lanjut di rumah)** | — |
-| ENV-HOME-DESK | Kamar / meja kerja Kaka di rumah ortu (Cileungsi) | Pagi (`STY-004`) + versi malam lampu meja | PENDING | — |
+| ENV-TERAS-01_v2_PorchWide | Teras & halaman depan rumah Cileungsi realistis (kursi rotan + meja kecil mepet dinding, rak sandal, keset, meteran PLN, motor bebek, pagar besi, gang) | Pagi hangat 90s cel, nol meja belajar/laptop | **APPROVED** (di `03 Environments` Flow) | `assets/03-environments/ENV-TERAS-01_v2_PorchWide.jpg` |
+| ENV-TERAS-02_v2_GateYard | Halaman depan menghadap pagar besi, motor bebek plat polos, & gang perumahan | Konsistensi 1:1 dengan `ENV-TERAS-01_v2` | **APPROVED** (di `03 Environments` Flow) | `assets/03-environments/ENV-TERAS-02_v2_GateYard.jpg` |
+| ENV-TERAS-01/02/03 (v1) | Teras lama dengan meja belajar & laptop di teras | Pagi hangat 90s cel | **REJECTED** *(tidak realistis: meja belajar/laptop tidak ditaruh di teras terbuka)* | `assets/06-experiments/exp-003-rejected-porch-desk/` |
+| ENV-KAMAR-01_Desk | Kamar / meja belajar Kaka di rumah ortu (Cileungsi) | Pagi hangat 90s cel (menggunakan `STY-004` sebagai base plate) + opsi malam lampu meja | **BASE APPROVED** (`STY-004`) | `assets/01-style/STY-004_2.1_PureStyle_90sCel.png` |
 | ENV-ROAD-COMMUTE | Jalanan Cileungsi–Bekasi | Pagi/sore, motor, suasana pinggiran Jabodetabek | PENDING | — |
-| ENV-SHOP-COUNTER | Konter HP (era 2010–2014) | Etalase kaca, sore/malam lampu neon hangat | PENDING | — |
+| ENV-SHOP-COUNTER | Ruko ATK & fotokopi Moe (area depan kawasan) | Etalase kaca, rak ATK, mesin fotokopi/print | PENDING | — |
 | ENV-CAMPUS-BEKASI | Area kampus / parkiran / kantin Bekasi | Siang/sore hangat | PENDING | — |
 
-## 4. Master Plates / Reusable B-Roll / Approved Outputs
-*Belum ada. Akan diisi setelah EXP-001 s/d EXP-007 selesai.*
+## 4. Site Maps (Denah Kawasan 2D) & Test Outputs
+
+| ID | Deskripsi | Model / Mode | Status | File Lokal |
+|---|---|---|---|---|
+| MAP-2D-ALT-A_LShape | Denah 2D tampak atas Alternatif A (Jalan L + 4 ruko depan + masjid + lapangan) | Gambar, Nano Banana 2.1 (Tinggi), 1:1 | **ARCHIVED (Tahap 1)** | `assets/06-experiments/map-2d/MAP-2D-ALT-A_LShape.jpg` |
+| MAP-2D-ALT-B_Loop | Denah 2D tampak atas Alternatif B (Loop asimetris) | Gambar, Nano Banana 2.1 (Tinggi), 1:1 | **ARCHIVED (Tahap 1)** | `assets/06-experiments/map-2d/MAP-2D-ALT-B_Loop.jpg` |
+| MAP-2D-V2_8Houses_DeadEnd | Denah 2D revisi Tahap 2 (`Ruko 1-4 -> Gate -> Masjid`, lapangan belakang masjid, jalan belok kiri mentok jalan buntu) | Gambar, Nano Banana 2.1 (Tinggi), 1:1 | **REVIEW TAHAP 2** *(9 rumah tergambar vs target 8; masjid agak besar)* | `assets/06-experiments/map-2d/MAP-2D-V2_8Houses_DeadEnd.jpg` |
+| EXP-004_TerasWide_Omni360p | Klip tes video pertama (`8 dtk`, `360p`, `8 kredit`, dari `ENV-TERAS-01_WideOut` v1) | Video Frame, Omni 1.2 Flash | **TEST OUTPUT** | `assets/06-experiments/exp-004/EXP-004_TerasWide_Omni360p.mp4` |
+
+## 5. Master Plates / Reusable B-Roll / Approved Outputs
+*Belum ada (Master Plates Teaser #1 & produksi klip video 720p siap dibuat setelah evaluasi denah kawasan selesai).*

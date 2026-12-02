@@ -7,6 +7,7 @@ Workspace dokumentasi, eksperimen, dan arsip aset untuk channel **Malasology** d
 | File | Isi |
 |---|---|
 | [UNIVERSE_BIBLE.md](UNIVERSE_BIBLE.md) | Panduan induk Hybrid Universe (`Malasology` x `MEKA`), canon karakter, lokasi, visual, & keputusan terbuka |
+| [WORLD_MAP.md](WORLD_MAP.md) | Spatial Bible: Peta mini RT/RW Cileungsi (4 tetangga, masjid, konter, kabel PLN) & denah rumah 8×14 m |
 | [AGENT.md](AGENT.md) | Aturan kerja & panduan operasional Google Flow Operator |
 | [CREDIT_PLAN.md](CREDIT_PLAN.md) | Rencana alokasi 3.150 kredit lintas 3 akun (Akun 1 habis 5 Des, Akun 2 habis 9 Des, Akun 3 ~1 bulan) |
 | [FLOW_FEATURE_MAP.md](FLOW_FEATURE_MAP.md) | Peta fitur aktual Google Flow & status verifikasi (VERIFIED / AVAILABLE / UNCERTAIN) |

@@ -57,9 +57,9 @@ Dokumen induk dunia fiksi bersama (**Hybrid Universe — Pendekatan C**) berdasa
 
 ## 4. Location Bible
 
-Lokasi disiapkan agar **berulang (*reusable*)** sehingga penonton langsung mengenali ruang tempat cerita berlangsung tanpa perlu penjelasan berulang (*target pembuatan gambar di EXP-003*):
+Lokasi disiapkan agar **berulang (*reusable*)** sehingga penonton langsung mengenali ruang tempat cerita berlangsung tanpa perlu penjelasan berulang. Tata ruang, 4 bangunan tetangga dalam jarak pandang, posisi masjid, dan denah rumah 8×14 m dirinci di [WORLD_MAP.md](WORLD_MAP.md).
 
-1. **Rumah Orang Tua & Teras (Cileungsi):** Sudut kamar/meja belajar Kaka (rujukan gaya awal di [`STY-004_2.1_PureStyle_90sCel.png`](assets/01-style/STY-004_2.1_PureStyle_90sCel.png)) dan teras ubin menghadap jalan perumahan Cileungsi.
+1. **Rumah Orang Tua & Teras (Cileungsi, Kavling 8×14 m):** Kamar Kaka dengan meja belajar (`STY-004` / `ENV-KAMAR-01_Desk`) dan teras keramik realistis menghadap carport, pagar besi, 4 rumah tetangga, serta gang perumahan berkabel tiang PLN (`ENV-TERAS-01_v2_PorchWide`, `ENV-TERAS-02_v2_GateYard`). *(Laptop/meja belajar hanya di dalam kamar, dilarang di teras.)*
 2. **Konter HP (Era 2010–2014 -> Berkembang):** Lokasi sejarah kerja sama Kaka & Moe (shift jaga, buku catatan, laci kas, dan kelak berkembang ke ATK/fotokopi/warung).
 3. **Jalanan Cileungsi–Bekasi & Kampus Bekasi:** Jalur komuter motor dan lingkungan kuliah Kaka.
 4. **Kantor IT / Ruang Kerja Modern:** Latar fase kerja Kaka dan potensi titik singgung dengan dunia profesional/MEKA.

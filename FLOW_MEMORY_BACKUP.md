@@ -15,7 +15,7 @@ Saat pindah ke **Akun 2 (5–9 Des)** dan **Akun 3 (Jan 2027)**, upload dulu fil
 
 ---
 
-## 4 Kartu `Memori` (semua `Gunakan memori` = ON)
+## 5 Kartu `Memori` (semua `Gunakan memori` = ON)
 
 ### Kartu 1
 - **Judul:** `Visual Style — Warm Sunlit 90s Cel`
@@ -51,4 +51,14 @@ Kaka (lahir 1992, tinggi 165 cm, kurus, postur santai agak slouchy, lebih pendek
 - **Deskripsi:**
 ```text
 Moe (lahir 1995, tinggi 170 cm, kurus, postur tegap rapi percaya diri, lebih tinggi sekitar 5 cm dibanding Kaka). Gaya anak gaul/stylish 2012-2014: potongan rambut barbershop modern tapered undercut fade rapi di tengkuk dengan rambut atas bervolume tertata. Pakaian khas: kemeja oxford slate-blue pas badan lengan panjang digulung ke lengan bawah, jam tangan di pergelangan kiri, chinos dark navy slim, sneakers low-top. Selalu 100% faceless (180° dari belakang).
+```
+
+### Kartu 5
+- **Judul:** `Lokasi: Teras Rumah Cileungsi (2010-2014)`
+- **Referensi (`+ Tambahkan referensi`):**
+  1. `ENV-TERAS-01_v2_PorchWide` (`assets/03-environments/ENV-TERAS-01_v2_PorchWide.jpg`)
+  2. `ENV-TERAS-02_v2_GateYard` (`assets/03-environments/ENV-TERAS-02_v2_GateYard.jpg`)
+- **Deskripsi:**
+```text
+Lokasi teras & halaman depan rumah sederhana di Cileungsi era 2010-2014 yang realistis sesuai rumah Indonesia: keramik teras bermotif, pintu/jendela kayu, kursi teras sederhana & meja kecil rendah menempel dinding, rak sandal, pot tanaman terakota, halaman semen, motor bebek hitam era 2012 plat polos, pagar besi rendah, dan gang perumahan Cileungsi. DILARANG ada meja belajar atau laptop di teras (laptop hanya berada di dalam kamar STY-004).
 ```

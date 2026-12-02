@@ -113,25 +113,63 @@ Saldo awal: **1.050 kredit** (2026-12-02 15:16 WIB)
 - Satu kartu `Memori` di `Agen Flow` mendukung **multi-referensi gambar** dan bertahan setelah panel ditutup/dibuka ulang, namun **hanya berlaku per project dan khusus `Agen Flow`** (saat pindah ke Akun 2 tgl 5 Des harus di-input ulang dari `FLOW_MEMORY_BACKUP.md`).
 - **Berikutnya:** **EXP-003 — Master Environment Pack (0 kredit)** untuk latar era 2010–2014 Cileungsi–Bekasi.
 
-## EXP-003 — Master Environment Pack `ENV-TERAS` (Parsial: 3A & 3B Selesai)
-- **Tanggal:** 2026-12-02 18:31–18:42 WIB
+## EXP-003 — Master Environment Pack `ENV-TERAS` (SELESAI)
+- **Tanggal:** 2026-12-02 18:31–23:53 WIB
 - **Project Flow:** `Content Lab — Master Assets`
 - **Tujuan:** Membangun 3 sudut kamera konsisten lokasi utama Teaser #1 (**Teras & Halaman Depan Rumah Cileungsi 2010–2014**) gaya `STY-004`, 0 orang, 0 teks/plat acak.
 - **Model & Mode:** `Mode: Gambar`, `🍌 Nano Banana 2.1` (`Tingkat penalaran: Sedang`), `9:16`, `x2`.
 - **Kredit sebelum / sesudah:** **1.050 / 1.050** (0 kredit terpakai).
 
-### Hasil Sementara (Diinspeksi Langsung)
+### Hasil (Diinspeksi Langsung)
 1. **Run 3A — `ENV-TERAS-01_WideOut` (Ref: `STY-004`):**
-   - File: `assets/03-environments/ENV-TERAS-01_WideOut.png` (di Flow sudah `Favorit`, rename `ENV-TERAS-01_WideOut`, dan masuk koleksi `03 Environments`).
+   - File: `assets/03-environments/ENV-TERAS-01_WideOut.png` (di Flow `Favorit`, masuk koleksi `03 Environments`).
    - Evaluasi: 0 orang, 0 teks/poster, plat motor bebek polos tanpa angka acak, meja kayu + laptop tebal 2012 + buku spiral + mug keramik cokelat di kiri teras, ubin bermotif, gerbang besi rendah & jalanan Cileungsi hangat 90s cel.
 2. **Run 3B — `ENV-TERAS-02_TableCorner` (Ref: hanya `ENV-TERAS-01_WideOut`):**
-   - File: `assets/03-environments/ENV-TERAS-02_TableCorner.png` (`Empty wooden porch table setup`, `step_497_shot_1_exp003_teras2_out1.png`).
-   - Evaluasi: Konsistensi 1:1 tinggi (meja kayu, kursi, laptop 2012, buku, mug, ubin, pilar, dan motor bebek di belakang semuanya cocok dengan `ENV-TERAS-01`, framing lebih fokus ke sudut meja). Output ke-2 (`Empty porch table with laptop`) duplikat wide framing.
-   - **Status di Flow saat berhenti:** Kedua output Run 3B masih ada di `Semua media` (belum di-rename/pindah karena user harus pulang).
-3. **Sisa tugas di rumah (sebelum masuk EXP-004):**
-   - Rename `Empty wooden porch table setup` → `ENV-TERAS-02_TableCorner` + `Favorit` + drag ke `03 Environments` (soft-trash `Empty porch table with laptop`).
-   - Jalankan Run 3C (`ENV-TERAS-03_GateYard` dari ref `ENV-TERAS-01_WideOut`, 0 kredit) → taruh di `03 Environments`.
-   - Tambah Kartu `Memori` ke-5 (`Lokasi: Teras Rumah Cileungsi (2010-2014)`) di `Setelan agen`, lalu lanjut **EXP-004 (tes video murah + 3 klip Teaser #1)** sebelum 5 Des.
+   - File: `assets/03-environments/ENV-TERAS-02_TableCorner.png` (`step_497_shot_1_exp003_teras2_out1.png`).
+   - Evaluasi: Konsistensi 1:1 tinggi (meja kayu, kursi, laptop 2012, buku, mug, ubin, pilar, dan motor bebek di belakang semuanya cocok dengan `ENV-TERAS-01`, framing lebih fokus ke sudut meja). Sudah di-rename `ENV-TERAS-02_TableCorner`, `Favorit`, dan masuk `03 Environments` (duplikat `Empty porch table with laptop` dipindah ke `Sampah`).
+3. **Run 3C — `ENV-TERAS-03_GateYard` (Ref: hanya `ENV-TERAS-01_WideOut`):**
+   - File: `assets/03-environments/ENV-TERAS-03_GateYard.jpg` (di Flow `Favorit`, masuk koleksi `03 Environments`; total koleksi `03 Environments` = **3**).
+   - Evaluasi: Single-frame 9:16 bersih, 0 orang, 0 teks/gibberish, plat motor polos tanpa angka acak, ubin/meja/laptop/gerbang/motor bebek konsisten 1:1 dengan `ENV-TERAS-01_WideOut`.
+4. **Kartu `Memori` ke-5 (`Agen Flow`):** Ditambahkan kartu `Lokasi: Teras Rumah Cileungsi (2010-2014)` dengan 3 referensi (`ENV-TERAS-01_WideOut`, `ENV-TERAS-02_TableCorner`, `ENV-TERAS-03_GateYard`) dan terverifikasi tersimpan permanen (`Gunakan memori` = ON).
+
+## EXP-004 — Tes Video Pertama: Image-to-Video 1 Frame Awal (`Omni 1.2 Flash 360p`)
+- **Tanggal:** 2026-12-02 23:53–2026-12-03 00:02 WIB
+- **Project Flow:** `Content Lab — Master Assets`
+- **Tujuan:** Menguji fitur `Mode: Video` (`Frame`, `Awal`) pada biaya termurah, memverifikasi konsumsi kredit aktual, kualitas gerak & konsistensi 90s cel, status audio, dan mengecek apakah UI `Perpanjang video` (Extend) / Scene Editor muncul setelah klip dibuat.
+- **Model & Mode:** `Mode: Video`, jenis `Frame`, `Omni 1.2 Flash`, `360p`, `8 dtk`, `9:16`, `x1`.
+- **Prompt:** `Subtle slow cinematic push-in across the quiet Indonesian porch in warm morning sunlight. Gentle morning breeze moves the tree leaves outside the low iron gate and lightly stirs the hanging porch details. Warm 90s Japanese cel animation aesthetic with subtle 35mm film grain, steady geometry, no people appearing, no text.`
+- **Referensi:** `ENV-TERAS-01_WideOut` di slot `Awal`.
+- **Kredit sebelum / sesudah:** **1.050 / 1.042** (**8 kredit** terpakai, sesuai estimasi UI).
+- **File lokal:** `assets/06-experiments/exp-004/EXP-004_TerasWide_Omni360p.mp4` (`2,735,034` bytes).
+- **Hasil & Evaluasi:**
+  - **Gerak & Kontinuitas:** Push-in sinematik halus dan stabil selama 8 detik melintasi teras menuju meja, laptop, buku, cangkir (dengan uap tipis naik), motor bebek, dan gerbang.
+  - **Konsistensi Gaya & Kebersihan:** Gaya 90s cel, cahaya pagi hangat, dan bayangan biru-ungu terjaga rapi; 0 orang muncul, 0 teks/gibberish, plat motor tetap polos.
+  - **UI Extend / Timeline Terverifikasi:** Membuka klip masuk ke Video/Scene Timeline Editor (`/edit/<id>`, timeline `00–15s`). Klik `+` (`Tambahkan klip`) di ujung klip memunculkan menu **`Tambahkan klip`** dan **`Perpanjang video`** (Extend), plus tombol **`Pisahkan klip`**, **`Simpan frame`**, dan kolom edit video **`Ketik petunjuk untuk mengedit video ini…`**.
+  - **Audio:** Tombol `Bisukan` di player aktif (unmuted by default), namun audio belum bisa diverifikasi isinya via browser headless.
+- **Berikutnya:** **EXP-005** (bandingkan `Veo 3.1 Lite` 10 kredit vs `Omni 1.2 Flash 720p` 24 kredit pada adegan berkarakter untuk Teaser #1).
+
+## EXP-003R — Revisi Realitas Teras Indonesia (`ENV-TERAS` v2)
+- **Tanggal:** 2026-12-03 00:08–00:22 WIB
+- **Project Flow:** `Content Lab — Master Assets`
+- **Tujuan:** Mengganti aset `ENV-TERAS` v1 yang tidak realistis (ada meja belajar & laptop di teras terbuka) dengan teras rumah Indonesia yang autentik tanpa carryover furnitur dari `STY-004`.
+- **Model & Mode:** `Mode: Gambar`, `🍌 Nano Banana 2.1` (`Tingkat penalaran: Sedang`), `9:16`, `x2`, **tanpa referensi `STY-004`** untuk sudut pertama (`ENV-TERAS-01_v2_PorchWide`), lalu dirantai ke `ENV-TERAS-02_v2_GateYard`.
+- **Kredit sebelum / sesudah:** **1.042 / 1.042** (`0 kredit` terpakai).
+- **File lokal:** `assets/03-environments/ENV-TERAS-01_v2_PorchWide.jpg` & `assets/03-environments/ENV-TERAS-02_v2_GateYard.jpg` (aset lama v1 dipindah ke `assets/06-experiments/exp-003-rejected-porch-desk/` dan `Sampah` di Flow).
+- **Hasil & Evaluasi:** 100% realistis rumah Indonesia (keramik bermotif, rak sandal plastik + keset, meteran PLN, kursi rotan & meja kopi kecil mepet dinding, pot terakota, carport semen, motor bebek plat polos, pagar besi, rumah tetangga & kabel tiang listrik di gang); nol meja belajar/laptop, nol orang, nol teks. Kartu `Memori` ke-5 di `Agen Flow` sudah diperbarui ke aset v2.
+
+## EXP-MAP-2D — Eksplorasi Denah Kawasan 2D Tampak Atas (Tahap 1 & 2)
+- **Tanggal:** 2026-12-03 01:11–01:40 WIB
+- **Project Flow:** `Content Lab — Master Assets`
+- **Tujuan:** Merancang tata letak 2D kawasan hunian Malasology (*perumahan kecil lama terbuka bernuansa kampung* dengan lore **"perumahan nggak jadi / jalan buntu modal habis"**).
+- **Model & Mode:** `Mode: Gambar`, `🍌 Nano Banana 2.1` (**`Tingkat penalaran: Tinggi`**, terverifikasi tetap `0 kredit`), `1:1`, `x2`, 0 referensi.
+- **Kredit sebelum / sesudah:** **1.042 / 1.042** (`0 kredit` terpakai).
+- **File lokal:**
+  - `assets/06-experiments/map-2d/MAP-2D-ALT-A_LShape.jpg` (Alternatif A — Jalan L + ujung buntu)
+  - `assets/06-experiments/map-2d/MAP-2D-ALT-B_Loop.jpg` (Alternatif B — Loop asimetris)
+  - `assets/06-experiments/map-2d/MAP-2D-V2_8Houses_DeadEnd.jpg` (Revisi Tahap 2 sesuai arahan user: depan `4 Ruko -> Gate -> Masjid`, `Lapangan` di belakang masjid, jalan belok kiri ke `Jalan Buntu`, target `8 rumah` dengan `R5` dihapus)
+- **Hasil & Evaluasi Jujur (`MAP-2D-V2_8Houses_DeadEnd.jpg`):**
+  - Urutan depan (`4 ruko` + parkir → `Gate` → `Masjid`), `Lapangan` di belakang masjid, jalan belok kiri ke `Jalan Buntu` di lahan kosong, serta kebersihan (`0` manusia, `0` hewan, `0` kendaraan, `0` teks) **sudah tepat**.
+  - **Catatan minor:** Masih ter-generate **9 rumah** (`4` utara + `4` selatan + `1` unit cokelat menghadap jalan masuk di bawah rumah sudut oranye) vs target **8 rumah**, dan ukuran atap masjid sedikit besar. Menunggu keputusan user: poles 1x lagi ke tepat 8 rumah atau lanjut Tahap 3 (visualisasi 3D).
 
 ## Rencana (belum dijalankan)
 
@@ -141,10 +179,11 @@ Saldo awal: **1.050 kredit** (2026-12-02 15:16 WIB)
 | EXP-001B | Penggantian style plate murni tanpa karakter (`STY-004`) | Gambar, Nano Banana 2.1 | 0 (SELESAI) |
 | EXP-002 | Karakter Kaka & Moe: Strict 180° Faceless Pack + Uji Konsistensi Berdua | Gambar, Nano Banana 2.1 | 0 (SELESAI) |
 | EXP-002B | Master karakter latar polos (Kaka 165 cm / Moe 170 cm), duo scale plate, & setup `Memori` Flow | Gambar + Setelan agen | 0 (SELESAI) |
-| EXP-003 | Lokasi `ENV-TERAS` 3 sudut (3A selesai di Flow, 3B tinggal rapikan, 3C lanjut di rumah) | Gambar | 0 (PARSIAL) |
-| EXP-004 | Gambar → video: 1 frame awal | Video Frame, Omni 1.2 Flash **360p** 8 dtk | 8 |
-| EXP-005 | Bandingkan model video, prompt sama | Veo 3.1 Lite vs Omni 1.2 720p | 10 + 24 |
-| EXP-006 | Konsistensi via Bahan (karakter + lokasi) | Video Bahan, Omni 1.2 360p | 8–16 |
-| EXP-007 | Multi-shot: frame awal/akhir + Scene Builder, cek extend | Frame + Adegan | ~30–50 |
+| EXP-003 / 003R | Lokasi `ENV-TERAS` realistis v2 + Kartu `Memori` ke-5 | Gambar | 0 (SELESAI) |
+| EXP-004 | Gambar → video: 1 frame awal (`Omni 1.2 Flash 360p 8 dtk`) | Video Frame | 8 (SELESAI) |
+| EXP-MAP-2D | Denah kawasan 2D tampak atas (Alternatif A/B + Revisi V2) | Gambar (`Tinggi`, `1:1`) | 0 (SELESAI) |
+| EXP-005 | Bandingkan model video 720p vs Lite (`Veo 3.1 Lite` vs `Omni 1.2 Flash 720p`) | Video Frame | 10 + 24 |
+| EXP-006 | Konsistensi via Bahan (karakter + lokasi, langsung 720p) | Video Bahan, Omni 1.2 720p | 24 |
+| EXP-007 | Multi-shot: frame awal/akhir + Scene Builder + Perpanjang video | Frame + Adegan | ~48–72 |
 
 Total estimasi: kurang dari 150 kredit sebelum mulai produksi B-roll.
