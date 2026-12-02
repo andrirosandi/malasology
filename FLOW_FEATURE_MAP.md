@@ -5,7 +5,7 @@ Recon: 2026-12-02 15:12–15:21 WIB (read-only, tanpa generate)
 
 Status: **VERIFIED** = sudah dites generate · **AVAILABLE** = terlihat di UI, belum dites · **UNAVAILABLE** = tidak ada · **UNCERTAIN** = belum bisa dipastikan
 
-> Belum ada fitur berstatus VERIFIED. Belum ada satu pun generasi yang dijalankan.
+> Status update (2026-12-02 16:04 WIB): `Mode: Gambar` (`Nano Banana Pro` & `Nano Banana 2.1`, 0 kredit) sudah **VERIFIED** lewat EXP-001. Menu per aset & viewer edit gambar sudah terlihat. Video belum dites.
 
 ## Kredit
 
@@ -45,7 +45,7 @@ Rasio video: 16:9, 9:16 saja · Resolusi (Omni): 360p, 720p · Output: x1–x4
 | # | Fitur | Status | Bukti / label UI |
 |---|---|---|---|
 | 1 | Organisasi project | AVAILABLE | `+ Project baru`, urut: Terakhir diubah / Tanggal dibuat / Judul |
-| 2 | Generate gambar | AVAILABLE | `Mode: Gambar` |
+| 2 | Generate gambar | **VERIFIED** | `Mode: Gambar` (`Nano Banana Pro` & `Nano Banana 2.1`, 9:16, x2, ~25–35 dtk/run, terbukti 0 kredit) |
 | 3 | Generate video | AVAILABLE | `Mode: Video` |
 | 4 | Model & mode | AVAILABLE | lihat tabel di atas |
 | 5 | Karakter | AVAILABLE | sidebar `Karakter`, `/character`: 6 template, deskripsi teks, `Upload`, `Tambahkan dari project`, pilih model Nano Banana |
@@ -56,9 +56,9 @@ Rasio video: 16:9, 9:16 saja · Resolusi (Omni): 360p, 720p · Output: x1–x4
 | 10 | Kontrol kamera / gerak | UNCERTAIN | tidak ada kontrol khusus di popover. Kemungkinan hanya lewat prompt |
 | 11 | Rasio & durasi | AVAILABLE | lihat tabel |
 | 12 | Audio / suara | UNCERTAIN | tidak ada toggle audio saat generate. Picker Flow Agent punya tab `Suara`. Ada tombol `Bisukan` di player. Apakah video menghasilkan suara belum diketahui |
-| 13 | Edit & iterasi | AVAILABLE | Scene Builder `/scene/<id>`: timeline, `Tambahkan klip`, `Pilih klip untuk diedit`, prompt Omni 1.2 Flash |
-| 14 | Organisasi aset | AVAILABLE | `Semua media`, `Karakter`, `Adegan`, `Koleksi`, `Alat`, `Sampah`, filter jenis/rasio/durasi/resolusi |
-| 15 | Export / download | AVAILABLE | `Download project`, `Download adegan`. Menu download per aset belum terlihat karena belum ada aset |
+| 13 | Edit & iterasi | AVAILABLE | Scene Builder `/scene/<id>` + **Edit viewer per gambar**: `Apa yang ingin Anda ubah?` (in-place edit), crop, `Gunakan kembali perintah`, `Animasikan`, `Tambahkan ke perintah` |
+| 14 | Organisasi aset | AVAILABLE | `Semua media`, `Karakter`, `Adegan`, `Koleksi`, `Alat`, `Sampah`, filter jenis/rasio/durasi/resolusi; per kartu: `Favorit`, `Ganti nama`, `Tetapkan sampul project` |
+| 15 | Export / download | AVAILABLE | `Download project`, `Download adegan`, dan **per aset**: `Download` di menu kartu & `Download media` di viewer edit |
 | 16 | Kredit & batas | AVAILABLE | biaya tampil sebelum generate ("Pembuatan akan menggunakan N kredit") |
 | — | Flow Agent (chat) | AVAILABLE | panel `Agen Flow`, setelan `Konfirmasi sebelum membuat` (Selalu/Jangan pernah), `Memori` |
 | — | Alat kustom | AVAILABLE | `/create-tool`: "pembuatan alat tidak memerlukan poin AI". Preset Filter gambar, Transformasi gaya, Pengatur kecepatan video |

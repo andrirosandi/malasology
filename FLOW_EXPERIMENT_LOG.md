@@ -10,6 +10,32 @@ Saldo awal: **1.050 kredit** (2026-12-02 15:16 WIB)
 - Pelajaran: gambar tampil 0 kredit, video mulai dari 8 kredit (Omni 1.2 Flash 360p). Tiga model video dihentikan 5 Des.
 - Berikutnya: EXP-001 (tes gaya visual dengan gambar)
 
+## EXP-001 — Tes Gaya Visual (Warm Sunlit 90s Cel)
+- **Tanggal:** 2026-12-02 15:55–16:04 WIB
+- **Project Flow:** `EXP-001 Style Test`
+- **Tujuan:** Membandingkan 2 varian gaya garis/tekstur + 2 model gambar (`Nano Banana Pro` vs `Nano Banana 2.1`) dengan subjek & framing identik (Kaka 2012 dari belakang di meja kerja rumah).
+- **Fitur diuji:** `Mode: Gambar`, rasio `9:16`, output `x2`, menu kartu & viewer edit.
+- **Kredit sebelum / sesudah:** **1.050 / 1.050** (0 kredit terpakai untuk 3 run / 6 gambar).
+- **Waktu generate:** ~25–35 detik per run (`x2`).
+
+### Perbandingan Output (diinspeksi langsung via screenshot)
+1. **Varian A (`Nano Banana Pro` — Clean Thin Ink)** — `assets/exp-001/variant_a_nanobananapro_clean.png`
+   - Style: Hangat, autentik 90s cel, dinding plester polos Indonesia, bayangan biru-ungu lembut.
+   - Faceless: Aman (3/4 belakang, tanpa mata/fitur wajah). Pose duduk kaki terlipat di kursi sangat natural/santai.
+   - Catatan: Rambut keriting baru sepundak/tengkuk (belum penuh sebahu).
+2. **Varian B (`Nano Banana Pro` — Textured Brush Ink)** — `assets/exp-001/variant_b_nanobananapro_textured.png`
+   - Style: Lebih mirip ilustrasi buku/cat air pastel daripada cel animation 90-an.
+   - Faceless: **Kurang aman** — sudut terlalu ke samping (profil telinga, rahang, pangkal hidung mulai terlihat).
+3. **Varian C (`Nano Banana 2.1`, Penalaran Sedang — Clean Thin Ink)** — `assets/exp-001/variant_c_nanobanana21_clean.png`
+   - Style: **TERBAIK.** Paling mendekati film animasi cel 90-an (garis tinta tipis tegas, cahaya pagi hangat lewat gorden tipis, bayangan biru-ungu kaya, grain halus, detail kamar hidup dengan rak buku/kalender/laptop 2012).
+   - Faceless: **Paling aman** (sudut belakang 3/4 ketat, wajah tersembunyi total).
+
+### Pelajaran
+- `Nano Banana 2.1` + **Clean Thin Ink** unggul untuk kualitas film 90s cel dan kepatuhan faceless.
+- Semua 3 run `x2` menghasilkan 1 gambar kolase 3-panel karena kata `"film still, 35mm film look"` di rasio `9:16`. Prompt selanjutnya harus memakai `"single full-bleed vertical 9:16 frame, no split screen, no panels, no film strip"`.
+- Per-asset menu kini terverifikasi punya: `Animasikan` (langsung ke video!), `Tambahkan ke perintah` (langsung jadi bahan!), `Download`, `Gunakan kembali perintah`, dan edit in-place `Apa yang ingin Anda ubah?`.
+- **Berikutnya:** Konfirmasi pilihan style dengan user (rekomendasi: Varian C — `Nano Banana 2.1` Clean Thin Ink), lalu lanjut **EXP-002 (Character Reference Pack: Kaka & Moe, 0 kredit)**.
+
 ## Rencana (belum dijalankan)
 
 | ID | Tes | Mode | Estimasi kredit |

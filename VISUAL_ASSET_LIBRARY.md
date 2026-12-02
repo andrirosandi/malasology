@@ -4,13 +4,13 @@ Indeks aset visual Content Lab (era kuliah 2010–2014, latar Cileungsi–Bekasi
 Semua aset dibuat di **Google Flow** lalu diunduh ke lokal agar bisa dipakai ulang di Akun 2 & 3 serta DaVinci Resolve.
 
 ## 1. Style References
-*Status: Sedang diuji di EXP-001.*
+*Status: EXP-001 selesai (0 kredit). Rekomendasi utama: **STY-003 (Varian C — Nano Banana 2.1, Clean Thin Ink)**. Menunggu persetujuan user.*
 
 | ID | Nama | Model | Status | File Lokal | Catatan |
 |---|---|---|---|---|---|
-| STY-001 | Warm Sunlit 90s Cel — Clean Thin Ink | Nano Banana Pro / 2.1 | PENDING | — | Varian A |
-| STY-002 | Warm Sunlit 90s Cel — Textured Brush Ink | Nano Banana Pro / 2.1 | PENDING | — | Varian B |
-| STY-003 | Warm Sunlit 90s Cel — Golden Afternoon Rim | Nano Banana Pro / 2.1 | PENDING | — | Varian C |
+| STY-001 | Warm Sunlit 90s Cel — Clean Thin Ink | Nano Banana Pro | TESTED | `assets/exp-001/variant_a_nanobananapro_clean.png` | Bagus, dinding lebih minimalis, pose sangat natural |
+| STY-002 | Warm Sunlit 90s Cel — Textured Brush Ink | Nano Banana Pro | REJECTED | `assets/exp-001/variant_b_nanobananapro_textured.png` | Terlalu cat-air/buku cerita & sudut terlalu profil |
+| STY-003 | Warm Sunlit 90s Cel — Clean Thin Ink (2.1) | Nano Banana 2.1 (Sedang) | **RECOMMENDED** | `assets/exp-001/variant_c_nanobanana21_clean.png` | Paling filmis 90s cel, detail ruang kaya, faceless paling aman |
 
 ## 2. Character References (180-Degree Safe-Angle Pack, Faceless)
 
