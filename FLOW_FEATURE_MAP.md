@@ -57,7 +57,7 @@ Rasio video: 16:9, 9:16 saja · Resolusi (Omni): 360p, 720p · Output: x1–x4
 | 11 | Rasio & durasi | AVAILABLE | lihat tabel |
 | 12 | Audio / suara | UNCERTAIN | tidak ada toggle audio saat generate. Picker Flow Agent punya tab `Suara`. Ada tombol `Bisukan` di player. Apakah video menghasilkan suara belum diketahui |
 | 13 | Edit & iterasi | AVAILABLE | Scene Builder `/scene/<id>` + **Edit viewer per gambar**: `Apa yang ingin Anda ubah?` (in-place edit), crop, `Gunakan kembali perintah`, `Animasikan`, `Tambahkan ke perintah` |
-| 14 | Organisasi aset | AVAILABLE | `Semua media`, `Karakter`, `Adegan`, `Koleksi`, `Alat`, `Sampah`, filter jenis/rasio/durasi/resolusi; per kartu: `Favorit`, `Ganti nama`, `Tetapkan sampul project` |
+| 14 | Organisasi aset | **VERIFIED** | `Semua media`, `Karakter`, `Adegan`, `Koleksi` (tambah aset ke koleksi via **drag-and-drop** kartu ke kartu koleksi), `Alat`, `Sampah` (soft-trash recoverable), `Favorit`, `Ganti nama`, `Tetapkan sampul project` |
 | 15 | Export / download | AVAILABLE | `Download project`, `Download adegan`, dan **per aset**: `Download` di menu kartu & `Download media` di viewer edit |
 | 16 | Kredit & batas | AVAILABLE | biaya tampil sebelum generate ("Pembuatan akan menggunakan N kredit") |
 | — | Flow Agent (chat) | AVAILABLE | panel `Agen Flow`, setelan `Konfirmasi sebelum membuat` (Selalu/Jangan pernah), `Memori` |
