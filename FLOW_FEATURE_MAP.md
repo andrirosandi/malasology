@@ -45,7 +45,7 @@ Rasio video: 16:9, 9:16 saja · Resolusi (Omni): 360p, 720p · Output: x1–x4
 | # | Fitur | Status | Bukti / label UI |
 |---|---|---|---|
 | 1 | Organisasi project | AVAILABLE | `+ Project baru`, urut: Terakhir diubah / Tanggal dibuat / Judul |
-| 2 | Generate gambar | **VERIFIED** | `Mode: Gambar` (`Nano Banana Pro` & `Nano Banana 2.1`, 9:16, x2, ~25–35 dtk/run, terbukti 0 kredit) |
+| 2 | Generate gambar | **VERIFIED** | `Mode: Gambar` (`Nano Banana Pro` & `Nano Banana 2.1`, 9:16 = **768×1376 px**, x2, ~8–35 dtk/run, terbukti 0 kredit) |
 | 3 | Generate video | AVAILABLE | `Mode: Video` |
 | 4 | Model & mode | AVAILABLE | lihat tabel di atas |
 | 5 | Karakter | AVAILABLE | sidebar `Karakter`, `/character`: 6 template, deskripsi teks, `Upload`, `Tambahkan dari project`, pilih model Nano Banana |

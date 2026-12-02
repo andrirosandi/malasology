@@ -34,14 +34,35 @@ Saldo awal: **1.050 kredit** (2026-12-02 15:16 WIB)
 - `Nano Banana 2.1` + **Clean Thin Ink** unggul untuk kualitas film 90s cel dan kepatuhan faceless.
 - Semua 3 run `x2` menghasilkan 1 gambar kolase 3-panel karena kata `"film still, 35mm film look"` di rasio `9:16`. Prompt selanjutnya harus memakai `"single full-bleed vertical 9:16 frame, no split screen, no panels, no film strip"`.
 - Per-asset menu kini terverifikasi punya: `Animasikan` (langsung ke video!), `Tambahkan ke perintah` (langsung jadi bahan!), `Download`, `Gunakan kembali perintah`, dan edit in-place `Apa yang ingin Anda ubah?`.
-- **Berikutnya:** Konfirmasi pilihan style dengan user (rekomendasi: Varian C — `Nano Banana 2.1` Clean Thin Ink), lalu lanjut **EXP-002 (Character Reference Pack: Kaka & Moe, 0 kredit)**.
+- **Berikutnya:** Ganti `STY-001` & `STY-003` dengan style plate murni tanpa manusia (`EXP-001B`), karena inspeksi full-res (`768×1376`) oleh user menemukan hidung pada `STY-001` akibat frasa `"three-quarter rear view"`.
+
+## EXP-001B — Penggantian Style Reference Murni Tanpa Karakter (`STY-004`)
+- **Tanggal:** 2026-12-02 16:25–16:30 WIB
+- **Project Flow:** `Content Lab — Master Assets`
+- **Tujuan:** Mengganti `STY-001` (hidung terlihat) dan `STY-003` (tepi pipi + poster teks AI) dengan **pure environment style plate** tanpa karakter manusia, bebas teks/poster, dan bebas kolase 3-panel.
+- **Fitur diuji:** `Mode: Gambar`, `🍌 Nano Banana 2.1` (`Tingkat penalaran: Sedang`), rasio `9:16`, output `x2`, `Sampah`, `Favorit`, drag-and-drop ke koleksi `01 Style References`.
+- **Prompt:** `Single continuous full-bleed vertical 9:16 artwork in analog 90s Japanese cel animation aesthetic with subtle 35mm film grain. Empty quiet bedroom study corner in a modest suburban Indonesian house circa 2012, completely uninhabited with no people. A worn wooden study desk holding an older chunky silver-gray 2012 laptop (screen off), a blank open spiral notebook, a pen, and a plain brown ceramic coffee mug, with an empty simple wooden chair tucked slightly askew. Plain weathered cream-white plaster walls with no posters, no wall art, no calendars, and no text anywhere. Warm clean morning sunlight streaming through simple sheer off-white curtains on a wooden-framed window, casting crisp warm light patches and soft cool blue-violet shadows across the desk and pale tiled floor. Clean thin dark-navy hand-drawn ink outlines, hand-painted matte gouache background textures, mature quiet cinematic atmosphere. No people, no characters, no text, no posters, no glossy 3D, no floating dust particles, no split screen, no panels, no film strip, no borders.`
+- **Referensi:** Tidak ada (pure text-to-image).
+- **Rasio / Durasi:** `9:16` / gambar diam.
+- **Kredit sebelum / sesudah:** **1.050 / 1.050** (0 kredit terpakai).
+- **Hasil (diinspeksi langsung):**
+  - **Output 1 (`STY-004_2.1_PureStyle_90sCel`, DIPILIH)** — `assets/01-style/STY-004_2.1_PureStyle_90sCel.png`:
+    - Single continuous frame 9:16 (tidak ada panel/border).
+    - 0 orang, 0 wajah, 0 poster/teks AI.
+    - Dinding plester krem Indonesia lengkap dengan stopkontak bulat kecil, meja kayu dengan laptop 2012 mati, buku spiral, pena, cangkir keramik, kursi kayu, gorden tipis dengan cahaya matahari pagi hangat + bayangan biru-ungu, garis tinta navy tipis + latar gouache matte 90s cel.
+  - **Output 2** — `assets/06-experiments/exp-001b/output_2_full.png`: juga single-frame bebas orang/teks, tapi sedikit lebih ramai (terminal kabel & tong sampah di lantai); dipindahkan ke `Sampah` di Flow.
+- **Yang berhasil:** Menghilangkan frasa `"film still"` dan menambahkan `"Single continuous full-bleed vertical 9:16 artwork ... no split screen, no panels, no film strip, no borders"` sukses menghasilkan **2/2 single frame** (tidak ada lagi kolase 3 panel). Style reference tanpa tokoh aman 100% dari kebocoran wajah.
+- **Yang gagal:** Tidak ada pada output EXP-001B.
+- **Pelajaran:** Style reference harus berupa **environment/still-life murni tanpa karakter**; untuk prompt karakter nanti, `"three-quarter rear view"` wajib dilarang dan diganti `180° dead-center rear view`, `high rear over-the-shoulder`, `backlit silhouette`, atau `hands close-up`.
+- **Berikutnya:** EXP-002 (Character Reference Pack: Kaka & Moe dengan sudut faceless ketat, 0 kredit).
 
 ## Rencana (belum dijalankan)
 
 | ID | Tes | Mode | Estimasi kredit |
 |---|---|---|---|
-| EXP-001 | Gaya: 2–3 varian Analog 90s Cel (ubah 1 variabel per varian), 9:16 | Gambar, Nano Banana Pro vs 2.1 | 0 |
-| EXP-002 | Karakter Kaka: 180° Safe-Angle Pack (belakang, 3/4 belakang, OTS, siluet, tangan) | Karakter / Gambar | 0 |
+| EXP-001 | Gaya: 2–3 varian Analog 90s Cel | Gambar, Nano Banana Pro vs 2.1 | 0 (SELESAI) |
+| EXP-001B | Penggantian style plate murni tanpa karakter (`STY-004`) | Gambar, Nano Banana 2.1 | 0 (SELESAI) |
+| EXP-002 | Karakter Kaka & Moe: Strict Faceless Pack (180° dead-back, OTS belakang, siluet, tangan) | Karakter / Gambar | 0 |
 | EXP-003 | Lokasi: meja kerja + teras, 3 sudut kamera per lokasi | Gambar | 0 |
 | EXP-004 | Gambar → video: 1 frame awal | Video Frame, Omni 1.2 Flash **360p** 8 dtk | 8 |
 | EXP-005 | Bandingkan model video, prompt sama | Veo 3.1 Lite vs Omni 1.2 720p | 10 + 24 |
