@@ -1,8 +1,28 @@
 # STORY_CONCEPTS.md
 
-Status: DRAFT v1 (2026-12-02). Storyboard lama (cabai di pot, motor ke kantor) **tidak dipakai lagi**.
+Status: **Teaser #1 DIKUNCI** (2026-12-02) · Storyboard lama (cabai di pot, motor ke kantor) **tidak dipakai lagi**.
 
-Dasar dari Aimem: sudut pandang "Efficiently Lazy" (malas bergerak, rajin berpikir), tokoh Kaka, Moe, Caca, Teteh, video standalone, faceless, VO Bahasa Indonesia gaya "gue", subtitle ID + EN, format 9:16, durasi 30 sampai 45 detik.
+Dasar dari Aimem: channel **Malasology** (*Malasology x MEKA Hybrid Universe*), sudut pandang *productive laziness*, tokoh Kaka & Moe, video standalone, 100% faceless (180° belakang/tangan/siluet), VO Bahasa Indonesia gaya "gue", subtitle ganda ID + EN, format `9:16`.
+
+---
+
+## Teaser #1 (DIKUNCI) — "Dua Jenis Orang" (Skenario B Revisi Final)
+
+- **Target durasi:** ~25 detik
+- **Lokasi:** Cukup **1 lokasi utama** (`ENV-TERAS` Teras & Halaman Depan Rumah Cileungsi era 2010–2014)
+- **Kebutuhan aset:** Shot 1 dari still (`0 kredit` + push-in DaVinci), Shot 2–4 dari **3 klip video AI**
+- **Finishing:** 90% Google Flow + 10% DaVinci Resolve (`1080×1920`, VO HP, musik `-24 dB`, subtitle ganda ID + EN, teks `MALASOLOGY`)
+
+| Shot | Detik | Visual (100% Faceless 180°) | VO (ID) | Subtitle (EN) | Produksi |
+|---|---|---|---|---|---|
+| **1** | 0–3 | Wide belakang Kaka (165 cm, kiri) & Moe (170 cm, kanan) berdiri sejajar di teras menghadap jalan (`ENV-TERAS-01_WideOut`) | `"Di tiap rumah, biasanya ada dua jenis orang."` | `In every house, there are usually two kinds of people.` | Still master plate + slow push-in DaVinci |
+| **2** | 3–9 | Belakang Moe (undercut rapi, kemeja *slate-blue* digulung, chinos, sneakers) melangkah mantap keluar teras menuju motor bebek 2012, melirik jam tangan kiri (`ENV-TERAS-01`/`03`) | `"Tipe pertama kayak adik gue, Moe. Rapi, teratur, ada masalah langsung gas dikerjain."` | `First type is my brother, Moe. Neat, structured, sees a problem and jumps right in.` | **Video AI #1** |
+| **3** | 9–17 | High rear OTS belakang Kaka (kaos olive, keriting sebahu) di kursi teras + close-up tangan mengaduk kopi lalu mengetik tenang di laptop tebal 2012 (`ENV-TERAS-02_TableCorner`) | `"Tipe kedua kayak gue... hmm, panggil aja gue Kaka. Diem dulu sepuluh menit, mikir gimana caranya biar kerjaan itu nggak perlu diulang besok."` | `Second type is me... hmm, just call me Kaka. Sit still for ten minutes, figuring out how to never repeat the same work tomorrow.` | **Video AI #2** + still |
+| **4** | 17–25 | Teras sore hangat: Kaka bersandar tenang memegang kopi, motor Moe melaju pelan keluar pagar → muncul teks **`MALASOLOGY`** | `"Dua-duanya kepakai. Tapi di sini kita lihat dunia dari mata orang yang malas ribet. Ini Malasology. Lo tim Moe apa tim gue?"` | `Both have their place. Here, we see the world through someone who hates wasted effort. This is Malasology. Team Moe, or my team?` | **Video AI #3** + title DaVinci |
+
+---
+
+## Draft Cerita Berikutnya (Untuk Setelah Teaser #1)
 
 Angka atau fakta keluarga yang belum dikonfirmasi ditulis sebagai `[...]`. Jangan diisi sebelum user konfirmasi.
 

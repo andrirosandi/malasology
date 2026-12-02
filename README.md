@@ -20,7 +20,14 @@ Workspace dokumentasi, eksperimen, dan arsip aset untuk channel **Malasology** d
 
 - `assets/01-style/` — Referensi gaya visual terpilih (`STY-004`)
 - `assets/02-characters/` — Master karakter 180° faceless latar polos (`Kaka 165 cm`, `Moe 170 cm`, + perbandingan tinggi)
-- `assets/03-environments/` — Referensi lokasi (Cileungsi–Bekasi era 2010–2014)
+- `assets/03-environments/` — Referensi lokasi (`ENV-TERAS-01_WideOut`, `ENV-TERAS-02_TableCorner`, dst.)
 - `assets/04-master-plates/` — Master plate komposisi siap animasi
 - `assets/05-broll/` — Stok klip B-roll 9:16 reusable
-- `assets/06-experiments/` — Arsip screenshot & hasil mentah per eksperimen (`exp-001/`, dst.)
+- `assets/06-experiments/` — Arsip screenshot & hasil mentah per eksperimen (`exp-001/` s/d `exp-003/`)
+
+## Lanjut Kerja di Rumah (`git clone`)
+
+1. `git clone https://github.com/andrirosandi/malasology.git` lalu buka folder tersebut sebagai workspace.
+2. Login Google Flow pakai akun **`andri.whatsapp.001@gmail.com`** → buka project **`Content Lab — Master Assets`** (saldo masih **1.050 kredit**, target habis maks **5 Des 2026**).
+3. Selesaikan sisa ringan **EXP-003** (0 kredit): rapikan `Empty wooden porch table setup` di `Semua media` menjadi `ENV-TERAS-02_TableCorner` ke koleksi `03 Environments`, generate sudut ke-3 (`ENV-TERAS-03_GateYard`), dan tambahkan Kartu `Memori` ke-5.
+4. Langsung lanjut **EXP-004** (tes video murah `Omni 1.2 Flash 360p` 8 kredit & `Veo 3.1 Lite` 10 kredit), produksi **3 klip video Teaser #1** (naskah di [STORY_CONCEPTS.md](STORY_CONCEPTS.md)) + B-roll, lalu download file original dari Flow sebelum pindah ke Akun 2 (5 Des). Finishing VO + `.srt` bilingual + export `1080×1920` dilakukan di DaVinci Resolve.

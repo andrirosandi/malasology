@@ -113,6 +113,26 @@ Saldo awal: **1.050 kredit** (2026-12-02 15:16 WIB)
 - Satu kartu `Memori` di `Agen Flow` mendukung **multi-referensi gambar** dan bertahan setelah panel ditutup/dibuka ulang, namun **hanya berlaku per project dan khusus `Agen Flow`** (saat pindah ke Akun 2 tgl 5 Des harus di-input ulang dari `FLOW_MEMORY_BACKUP.md`).
 - **Berikutnya:** **EXP-003 — Master Environment Pack (0 kredit)** untuk latar era 2010–2014 Cileungsi–Bekasi.
 
+## EXP-003 — Master Environment Pack `ENV-TERAS` (Parsial: 3A & 3B Selesai)
+- **Tanggal:** 2026-12-02 18:31–18:42 WIB
+- **Project Flow:** `Content Lab — Master Assets`
+- **Tujuan:** Membangun 3 sudut kamera konsisten lokasi utama Teaser #1 (**Teras & Halaman Depan Rumah Cileungsi 2010–2014**) gaya `STY-004`, 0 orang, 0 teks/plat acak.
+- **Model & Mode:** `Mode: Gambar`, `🍌 Nano Banana 2.1` (`Tingkat penalaran: Sedang`), `9:16`, `x2`.
+- **Kredit sebelum / sesudah:** **1.050 / 1.050** (0 kredit terpakai).
+
+### Hasil Sementara (Diinspeksi Langsung)
+1. **Run 3A — `ENV-TERAS-01_WideOut` (Ref: `STY-004`):**
+   - File: `assets/03-environments/ENV-TERAS-01_WideOut.png` (di Flow sudah `Favorit`, rename `ENV-TERAS-01_WideOut`, dan masuk koleksi `03 Environments`).
+   - Evaluasi: 0 orang, 0 teks/poster, plat motor bebek polos tanpa angka acak, meja kayu + laptop tebal 2012 + buku spiral + mug keramik cokelat di kiri teras, ubin bermotif, gerbang besi rendah & jalanan Cileungsi hangat 90s cel.
+2. **Run 3B — `ENV-TERAS-02_TableCorner` (Ref: hanya `ENV-TERAS-01_WideOut`):**
+   - File: `assets/03-environments/ENV-TERAS-02_TableCorner.png` (`Empty wooden porch table setup`, `step_497_shot_1_exp003_teras2_out1.png`).
+   - Evaluasi: Konsistensi 1:1 tinggi (meja kayu, kursi, laptop 2012, buku, mug, ubin, pilar, dan motor bebek di belakang semuanya cocok dengan `ENV-TERAS-01`, framing lebih fokus ke sudut meja). Output ke-2 (`Empty porch table with laptop`) duplikat wide framing.
+   - **Status di Flow saat berhenti:** Kedua output Run 3B masih ada di `Semua media` (belum di-rename/pindah karena user harus pulang).
+3. **Sisa tugas di rumah (sebelum masuk EXP-004):**
+   - Rename `Empty wooden porch table setup` → `ENV-TERAS-02_TableCorner` + `Favorit` + drag ke `03 Environments` (soft-trash `Empty porch table with laptop`).
+   - Jalankan Run 3C (`ENV-TERAS-03_GateYard` dari ref `ENV-TERAS-01_WideOut`, 0 kredit) → taruh di `03 Environments`.
+   - Tambah Kartu `Memori` ke-5 (`Lokasi: Teras Rumah Cileungsi (2010-2014)`) di `Setelan agen`, lalu lanjut **EXP-004 (tes video murah + 3 klip Teaser #1)** sebelum 5 Des.
+
 ## Rencana (belum dijalankan)
 
 | ID | Tes | Mode | Estimasi kredit |
@@ -121,7 +141,7 @@ Saldo awal: **1.050 kredit** (2026-12-02 15:16 WIB)
 | EXP-001B | Penggantian style plate murni tanpa karakter (`STY-004`) | Gambar, Nano Banana 2.1 | 0 (SELESAI) |
 | EXP-002 | Karakter Kaka & Moe: Strict 180° Faceless Pack + Uji Konsistensi Berdua | Gambar, Nano Banana 2.1 | 0 (SELESAI) |
 | EXP-002B | Master karakter latar polos (Kaka 165 cm / Moe 170 cm), duo scale plate, & setup `Memori` Flow | Gambar + Setelan agen | 0 (SELESAI) |
-| EXP-003 | Lokasi: meja kerja + teras, 3 sudut kamera per lokasi | Gambar | 0 |
+| EXP-003 | Lokasi `ENV-TERAS` 3 sudut (3A selesai di Flow, 3B tinggal rapikan, 3C lanjut di rumah) | Gambar | 0 (PARSIAL) |
 | EXP-004 | Gambar → video: 1 frame awal | Video Frame, Omni 1.2 Flash **360p** 8 dtk | 8 |
 | EXP-005 | Bandingkan model video, prompt sama | Veo 3.1 Lite vs Omni 1.2 720p | 10 + 24 |
 | EXP-006 | Konsistensi via Bahan (karakter + lokasi) | Video Bahan, Omni 1.2 360p | 8–16 |

@@ -55,8 +55,10 @@ Semua aset dibuat di **Google Flow** lalu diunduh ke lokal agar bisa dipakai ula
 
 | ID | Lokasi | Suasana / Pencahayaan | Status | File Lokal |
 |---|---|---|---|---|
-| ENV-HOME-DESK | Kamar / meja kerja Kaka di rumah ortu (Cileungsi) | Pagi/sore hangat + versi malam lampu meja | PENDING | — |
-| ENV-HOME-TERRACE | Teras rumah ortu (Cileungsi) | Sore hangat, rumah Indonesia 2010-an | PENDING | — |
+| ENV-TERAS-01_WideOut | Teras & halaman depan rumah Cileungsi 2010–2014 (wide keluar ke pagar & motor bebek) | Pagi hangat 90s cel, ubin bermotif, meja laptop 2012 + mug | **APPROVED** (di `03 Environments` Flow) | `assets/03-environments/ENV-TERAS-01_WideOut.png` |
+| ENV-TERAS-02_TableCorner | Sudut meja teras Cileungsi (medium close-up laptop 2012, buku spiral, kopi) | Konsistensi 1:1 dengan `ENV-TERAS-01` | **GENERATED** *(di `Semua media` Flow sbg `Empty wooden porch table setup`; rapikan ke `03 Environments` di rumah)* | `assets/03-environments/ENV-TERAS-02_TableCorner.png` |
+| ENV-TERAS-03_GateYard | Gerbang depan & motor bebek 2012 menghadap gang Cileungsi | Turunan dari `ENV-TERAS-01` | **PENDING (lanjut di rumah)** | — |
+| ENV-HOME-DESK | Kamar / meja kerja Kaka di rumah ortu (Cileungsi) | Pagi (`STY-004`) + versi malam lampu meja | PENDING | — |
 | ENV-ROAD-COMMUTE | Jalanan Cileungsi–Bekasi | Pagi/sore, motor, suasana pinggiran Jabodetabek | PENDING | — |
 | ENV-SHOP-COUNTER | Konter HP (era 2010–2014) | Etalase kaca, sore/malam lampu neon hangat | PENDING | — |
 | ENV-CAMPUS-BEKASI | Area kampus / parkiran / kantin Bekasi | Siang/sore hangat | PENDING | — |
