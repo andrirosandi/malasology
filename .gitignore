@@ -1,0 +1,11 @@
+# OS & editor junk
+.DS_Store
+Thumbs.db
+desktop.ini
+*.tmp
+*.bak
+
+# Large raw video exports (keep reference images & docs in git)
+*.mov
+*.mkv
+*.avi
