@@ -5,7 +5,7 @@ Recon: 2026-12-02 15:12–15:21 WIB (read-only, tanpa generate)
 
 Status: **VERIFIED** = sudah dites generate · **AVAILABLE** = terlihat di UI, belum dites · **UNAVAILABLE** = tidak ada · **UNCERTAIN** = belum bisa dipastikan
 
-> Status update (2026-12-02 16:04 WIB): `Mode: Gambar` (`Nano Banana Pro` & `Nano Banana 2.1`, 0 kredit) sudah **VERIFIED** lewat EXP-001. Menu per aset & viewer edit gambar sudah terlihat. Video belum dites.
+> Status update (2026-12-02 17:00 WIB): `Mode: Gambar` (`Nano Banana Pro` & `Nano Banana 2.1`, 0 kredit), multi-referensi gambar (`>= 5` lampiran sekaligus di Gambar Mode = 0 kredit), `Koleksi` (drag-and-drop), dan picker `Karakter` (`/character` read-only) sudah **VERIFIED**. Video belum dites.
 
 ## Kredit
 
@@ -48,9 +48,9 @@ Rasio video: 16:9, 9:16 saja · Resolusi (Omni): 360p, 720p · Output: x1–x4
 | 2 | Generate gambar | **VERIFIED** | `Mode: Gambar` (`Nano Banana Pro` & `Nano Banana 2.1`, 9:16 = **768×1376 px**, x2, ~8–35 dtk/run, terbukti 0 kredit) |
 | 3 | Generate video | AVAILABLE | `Mode: Video` |
 | 4 | Model & mode | AVAILABLE | lihat tabel di atas |
-| 5 | Karakter | AVAILABLE | sidebar `Karakter`, `/character`: 6 template, deskripsi teks, `Upload`, `Tambahkan dari project`, pilih model Nano Banana |
-| 6 | Ingredients / bahan | AVAILABLE | Video → `Bahan` + picker `+` (pilih project, upload media, cari aset) |
-| 7 | Referensi gambar | AVAILABLE | `Upload media` di picker, tab `File yang diupload` |
+| 5 | Karakter | AVAILABLE (UI picker **VERIFIED**) | sidebar `Karakter`, `/character`: 6 template, deskripsi teks, `Upload`, `Tambahkan dari project` (membuka modal pemilih aset per project dengan tab `Gambar`/`File yang diupload`, `Upload media`, pencarian, urut `Terbaru`, preview, dan tombol `Tambahkan media`; generasi di `/character` belum dijalankan) |
+| 6 | Ingredients / bahan | **VERIFIED** (Gambar) · AVAILABLE (Video) | Di `Mode: Gambar`: picker `+` mendukung **minimal 5 referensi sekaligus** (uji 1–5 lampiran semuanya **0 kredit**). Catatan: referensi ruangan penuh ikut membawa furnitur kecuali diblok eksplisit di prompt. Video `Bahan` belum dites |
+| 7 | Referensi gambar | **VERIFIED** (Gambar) | `Tambahkan bahan ke kotak perintah` (`+`) + `Upload media` / aset project di `Mode: Gambar` berhasil jaga identitas Kaka & Moe lintas pose dan latar (lihat EXP-002) |
 | 8 | Frame awal / akhir | AVAILABLE | Video → `Frame`: slot `Awal`, `Akhir`, tombol tukar |
 | 9 | Extend / lanjutan video | UNCERTAIN | tidak muncul di project kosong. Kemungkinan baru muncul setelah ada klip |
 | 10 | Kontrol kamera / gerak | UNCERTAIN | tidak ada kontrol khusus di popover. Kemungkinan hanya lewat prompt |

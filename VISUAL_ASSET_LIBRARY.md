@@ -15,30 +15,30 @@ Semua aset dibuat di **Google Flow** lalu diunduh ke lokal agar bisa dipakai ula
 
 ## 2. Character References (Strict Faceless Safe-Angle Pack)
 
-> **Aturan sudut ketat (pasca-temuan EXP-001):** DILARANG memakai `"three-quarter rear view"` karena memutar kepala ~45° dan memunculkan hidung/pipi. Gunakan hanya: `180° Dead-Center Back View`, `High Rear Over-the-Shoulder`, `Backlit Silhouette`, atau `Hands / Gesture Close-Up`.
+> **Aturan sudut ketat (pasca-temuan EXP-001 & EXP-002):** DILARANG memakai `"three-quarter rear view"` karena memutar kepala ~45° dan memunculkan hidung/pipi. Juga **TIDAK membuat referensi wajah polos/manekin tampak depan**, karena berkesan horor, memancing kamera AI memutar ke depan, dan model video tetap berisiko mengarang mata/hidung. Gunakan hanya: `180° Dead-Center Back View`, `High Rear Over-the-Shoulder`, `Backlit Silhouette`, atau `Hands / Gesture Close-Up` (crop bawah dagu jika perlu sudut depan).
 
 ### Kaka (MC)
 - **Profil:** Lahir 1992 (umur 18–22 di era 2010–2014), anak ke-3.
 - **Visual:** Kurus, rambut keriting panjang sebahu (kadang digerai, kadang diikat santai), pembawaan santai/sedikit urakan.
-- **Pakaian khas:** Kaos kasual (polos/muted tone, bukan motif mencolok), celana santai/jeans, sandal/sepatu kasual.
+- **Pakaian khas:** Kaos kasual (olive pudar polos), celana jeans charcoal longgar, sandal jepit gelap.
 - **Aturan faceless:** Tidak ada mata, hidung, atau profil wajah terlihat. Selalu 180° dead-center back view, high rear over-the-shoulder, siluet backlit, atau close-up tangan.
 
 | ID | Sudut | Rambut | Status | File Lokal |
 |---|---|---|---|---|
-| CHR-KAKA-01 | 180° Dead-Center Back View (full/medium) | Digerai sebahu | PENDING | — |
-| CHR-KAKA-02 | 180° Dead-Center Back View | Diikat santai | PENDING | — |
+| CHR-KAKA-01 | 180° Dead-Center Back View (full body) | Digerai sebahu | **APPROVED** | `assets/02-characters/CHR-KAKA-01_Back_LooseHair.png` |
+| CHR-KAKA-02 | 180° Dead-Center Back View (full body) | Diikat rendah santai | **APPROVED** | `assets/02-characters/CHR-KAKA-02_Back_TiedHair.png` |
 | CHR-KAKA-03 | High Rear Over-the-Shoulder (duduk/kerja) | Digerai / diikat | PENDING | — |
 | CHR-KAKA-04 | Backlit Silhouette (berdiri/jalan) | Digerai sebahu | PENDING | — |
 | CHR-KAKA-05 | Hands / Gesture Close-Up (cropped below chin) | — | PENDING | — |
 
 ### Moe (Adik laki-laki)
 - **Profil:** Lahir 1995 (umur 15–19 di era 2010–2014), anak ke-4.
-- **Visual:** Tinggi sedang, kurus, rambut rapi tertata, pembawaan lebih teratur dan rapi dibanding Kaka.
-- **Pakaian khas:** Kemeja rapi (lengan pendek atau lengan panjang digulung), celana rapi.
+- **Visual:** Tinggi sedang, kurus, **rambut pendek rapi & stylish (modern tapered undercut/fade, gaya anak gaul 2012–2014)**, pembawaan lebih teratur, rapi, dan percaya diri dibanding Kaka.
+- **Pakaian khas:** Kemeja oxford slate-blue pas badan lengan panjang digulung ke lengan bawah, jam tangan kiri, celana chinos dark navy slim, sneakers low-top.
 
 | ID | Sudut | Status | File Lokal |
 |---|---|---|---|
-| CHR-MOE-01 | 180° Dead-Center Back View (full/medium) | PENDING | — |
+| CHR-MOE-01 | 180° Dead-Center Back View (full body, stylish/gaul) | **APPROVED** | `assets/02-characters/CHR-MOE-01_Back_StylishGaul.png` |
 | CHR-MOE-02 | High Rear Over-the-Shoulder | PENDING | — |
 | CHR-MOE-03 | Backlit Silhouette / Hands Close-Up | PENDING | — |
 
