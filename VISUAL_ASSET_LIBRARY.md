@@ -8,9 +8,9 @@ Semua aset dibuat di **Google Flow** lalu diunduh ke lokal agar bisa dipakai ula
 
 | ID | Nama | Model | Status | File Lokal | Catatan |
 |---|---|---|---|---|---|
-| STY-001 | Warm Sunlit 90s Cel — Clean Thin Ink | Nano Banana Pro | TESTED | `assets/exp-001/variant_a_nanobananapro_clean.png` | Bagus, dinding lebih minimalis, pose sangat natural |
-| STY-002 | Warm Sunlit 90s Cel — Textured Brush Ink | Nano Banana Pro | REJECTED | `assets/exp-001/variant_b_nanobananapro_textured.png` | Terlalu cat-air/buku cerita & sudut terlalu profil |
-| STY-003 | Warm Sunlit 90s Cel — Clean Thin Ink (2.1) | Nano Banana 2.1 (Sedang) | **RECOMMENDED** | `assets/exp-001/variant_c_nanobanana21_clean.png` | Paling filmis 90s cel, detail ruang kaya, faceless paling aman |
+| STY-001 | Warm Sunlit 90s Cel — Clean Thin Ink | Nano Banana Pro | TESTED | `assets/01-style/STY-001_Pro_Clean90sCel.png` | Bagus, dinding lebih minimalis ala Indonesia, pose sangat natural |
+| STY-002 | Warm Sunlit 90s Cel — Textured Brush Ink | Nano Banana Pro | REJECTED | `assets/06-experiments/exp-001/variant_b_nanobananapro_textured.png` | Terlalu cat-air/buku cerita & sudut terlalu profil (gagal faceless) |
+| STY-003 | Warm Sunlit 90s Cel — Clean Thin Ink (2.1) | Nano Banana 2.1 (Sedang) | **RECOMMENDED** | `assets/01-style/STY-003_2.1_Clean90sCel.png` | Paling filmis 90s cel, detail ruang kaya, faceless paling aman |
 
 ## 2. Character References (180-Degree Safe-Angle Pack, Faceless)
 

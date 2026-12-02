@@ -19,14 +19,14 @@ Saldo awal: **1.050 kredit** (2026-12-02 15:16 WIB)
 - **Waktu generate:** ~25–35 detik per run (`x2`).
 
 ### Perbandingan Output (diinspeksi langsung via screenshot)
-1. **Varian A (`Nano Banana Pro` — Clean Thin Ink)** — `assets/exp-001/variant_a_nanobananapro_clean.png`
+1. **Varian A (`Nano Banana Pro` — Clean Thin Ink)** — `assets/01-style/STY-001_Pro_Clean90sCel.png`
    - Style: Hangat, autentik 90s cel, dinding plester polos Indonesia, bayangan biru-ungu lembut.
    - Faceless: Aman (3/4 belakang, tanpa mata/fitur wajah). Pose duduk kaki terlipat di kursi sangat natural/santai.
    - Catatan: Rambut keriting baru sepundak/tengkuk (belum penuh sebahu).
-2. **Varian B (`Nano Banana Pro` — Textured Brush Ink)** — `assets/exp-001/variant_b_nanobananapro_textured.png`
+2. **Varian B (`Nano Banana Pro` — Textured Brush Ink)** — `assets/06-experiments/exp-001/variant_b_nanobananapro_textured.png`
    - Style: Lebih mirip ilustrasi buku/cat air pastel daripada cel animation 90-an.
    - Faceless: **Kurang aman** — sudut terlalu ke samping (profil telinga, rahang, pangkal hidung mulai terlihat).
-3. **Varian C (`Nano Banana 2.1`, Penalaran Sedang — Clean Thin Ink)** — `assets/exp-001/variant_c_nanobanana21_clean.png`
+3. **Varian C (`Nano Banana 2.1`, Penalaran Sedang — Clean Thin Ink)** — `assets/01-style/STY-003_2.1_Clean90sCel.png`
    - Style: **TERBAIK.** Paling mendekati film animasi cel 90-an (garis tinta tipis tegas, cahaya pagi hangat lewat gorden tipis, bayangan biru-ungu kaya, grain halus, detail kamar hidup dengan rak buku/kalender/laptop 2012).
    - Faceless: **Paling aman** (sudut belakang 3/4 ketat, wajah tersembunyi total).
 
