@@ -15,32 +15,41 @@ Semua aset dibuat di **Google Flow** lalu diunduh ke lokal agar bisa dipakai ula
 
 ## 2. Character References (Strict Faceless Safe-Angle Pack)
 
-> **Aturan sudut ketat (pasca-temuan EXP-001 & EXP-002):** DILARANG memakai `"three-quarter rear view"` karena memutar kepala ~45° dan memunculkan hidung/pipi. Juga **TIDAK membuat referensi wajah polos/manekin tampak depan**, karena berkesan horor, memancing kamera AI memutar ke depan, dan model video tetap berisiko mengarang mata/hidung. Gunakan hanya: `180° Dead-Center Back View`, `High Rear Over-the-Shoulder`, `Backlit Silhouette`, atau `Hands / Gesture Close-Up` (crop bawah dagu jika perlu sudut depan).
+> **Aturan sudut & latar ketat (pasca-temuan EXP-001, EXP-002 & EXP-002B):**
+> 1. DILARANG memakai `"three-quarter rear view"` karena memutar kepala ~45° dan memunculkan hidung/pipi. Juga **TIDAK membuat referensi wajah polos/manekin tampak depan**, karena berkesan horor, memancing kamera AI memutar ke depan, dan model video tetap berisiko mengarang mata/hidung. Gunakan hanya: `180° Dead-Center Back View`, `High Rear Over-the-Shoulder`, `Backlit Silhouette`, atau `Hands / Gesture Close-Up` (crop bawah dagu jika perlu sudut depan).
+> 2. **Latar polos tanpa garis ukur:** Master karakter memakai **latar studio krem-putih polos (`#F6F3EC`)** tanpa furnitur/ruangan agar tidak membawa meja/ubin nyasar ke adegan baru, dan **dilarang memakai garis ukur/penggaris/angka tinggi** di dalam gambar karena rawan bocor sebagai teks/garis ke latar video. Selisih tinggi (**Kaka 165 cm vs Moe 170 cm**) dikunci lewat headroom konsisten + plate perbandingan berdua (`CHR-DUO-HEIGHT_Kaka165_Moe170`).
 
-### Kaka (MC)
+### Kaka (MC — 165 cm)
 - **Profil:** Lahir 1992 (umur 18–22 di era 2010–2014), anak ke-3.
-- **Visual:** Kurus, rambut keriting panjang sebahu (kadang digerai, kadang diikat santai), pembawaan santai/sedikit urakan.
+- **Visual:** Tinggi **165 cm** (~5 cm lebih pendek dari Moe), kurus, rambut keriting panjang sebahu (kadang digerai, kadang diikat santai), pembawaan santai/sedikit urakan.
 - **Pakaian khas:** Kaos kasual (olive pudar polos), celana jeans charcoal longgar, sandal jepit gelap.
 - **Aturan faceless:** Tidak ada mata, hidung, atau profil wajah terlihat. Selalu 180° dead-center back view, high rear over-the-shoulder, siluet backlit, atau close-up tangan.
 
 | ID | Sudut | Rambut | Status | File Lokal |
 |---|---|---|---|---|
-| CHR-KAKA-01 | 180° Dead-Center Back View (full body) | Digerai sebahu | **APPROVED** | `assets/02-characters/CHR-KAKA-01_Back_LooseHair.png` |
-| CHR-KAKA-02 | 180° Dead-Center Back View (full body) | Diikat rendah santai | **APPROVED** | `assets/02-characters/CHR-KAKA-02_Back_TiedHair.png` |
+| CHR-KAKA-01 | 180° Dead-Center Back View (full body, latar polos) | Digerai sebahu | **APPROVED** | `assets/02-characters/CHR-KAKA-01_Clean_LooseHair.png` |
+| CHR-KAKA-02 | 180° Dead-Center Back View (full body, latar polos) | Diikat rendah santai | **APPROVED** | `assets/02-characters/CHR-KAKA-02_Clean_TiedHair.png` |
 | CHR-KAKA-03 | High Rear Over-the-Shoulder (duduk/kerja) | Digerai / diikat | PENDING | — |
 | CHR-KAKA-04 | Backlit Silhouette (berdiri/jalan) | Digerai sebahu | PENDING | — |
 | CHR-KAKA-05 | Hands / Gesture Close-Up (cropped below chin) | — | PENDING | — |
 
-### Moe (Adik laki-laki)
+### Moe (Adik laki-laki — 170 cm)
 - **Profil:** Lahir 1995 (umur 15–19 di era 2010–2014), anak ke-4.
-- **Visual:** Tinggi sedang, kurus, **rambut pendek rapi & stylish (modern tapered undercut/fade, gaya anak gaul 2012–2014)**, pembawaan lebih teratur, rapi, dan percaya diri dibanding Kaka.
+- **Visual:** Tinggi **170 cm** (~5 cm lebih tinggi dari Kaka), kurus, **rambut pendek rapi & stylish (modern tapered undercut/fade, gaya anak gaul 2012–2014)**, pembawaan lebih teratur, rapi, dan percaya diri dibanding Kaka.
 - **Pakaian khas:** Kemeja oxford slate-blue pas badan lengan panjang digulung ke lengan bawah, jam tangan kiri, celana chinos dark navy slim, sneakers low-top.
 
 | ID | Sudut | Status | File Lokal |
 |---|---|---|---|
-| CHR-MOE-01 | 180° Dead-Center Back View (full body, stylish/gaul) | **APPROVED** | `assets/02-characters/CHR-MOE-01_Back_StylishGaul.png` |
+| CHR-MOE-01 | 180° Dead-Center Back View (full body, latar polos, stylish/gaul) | **APPROVED** | `assets/02-characters/CHR-MOE-01_Clean_StylishGaul.png` |
 | CHR-MOE-02 | High Rear Over-the-Shoulder | PENDING | — |
 | CHR-MOE-03 | Backlit Silhouette / Hands Close-Up | PENDING | — |
+
+### Perbandingan Skala Tinggi & Uji Konsistensi Berdua
+
+| ID | Deskripsi | Status | File Lokal |
+|---|---|---|---|
+| CHR-DUO-HEIGHT_Kaka165_Moe170 | Kaka (kiri, 165 cm) vs Moe (kanan, 170 cm) berdiri sejajar di latar polos tanpa garis ukur | **APPROVED** | `assets/02-characters/CHR-DUO-HEIGHT_Kaka165_Moe170.png` |
+| TEST-002_KakaMoe_Porch_v2 | Kaka & Moe berdampingan di teras rumah Cileungsi sore hari (uji 3 referensi) | **APPROVED (TEST)** | `assets/06-experiments/exp-002/step_309_shot_2_exp002_2dv2_out1.png` |
 
 ## 3. Environment References (Latar Cileungsi & Bekasi, 2010–2014)
 

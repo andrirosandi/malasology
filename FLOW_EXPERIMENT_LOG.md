@@ -86,6 +86,33 @@ Saldo awal: **1.050 kredit** (2026-12-02 15:16 WIB)
 - Untuk memisahkan karakter dari furnitur `STY-004`, tuliskan larangan furnitur eksplisit saat memakai `STY-004` sebagai style ref, atau buat Environment Plate di EXP-003 terlebih dahulu.
 - **Berikutnya:** **EXP-003 — Master Environment Pack (0 kredit)** untuk latar era 2010–2014 Cileungsi–Bekasi (Kamar/Meja Kerja, Teras Cileungsi, Konter HP 2012, Jalanan Cileungsi–Bekasi).
 
+## EXP-002B — Master Karakter Latar Polos (Kaka 165 cm / Moe 170 cm) & Konfigurasi `Memori` Agen Flow
+- **Tanggal:** 2026-12-02 17:10–17:37 WIB
+- **Project Flow:** `Content Lab — Master Assets`
+- **Tujuan:** Mengganti master karakter EXP-002 yang masih membawa meja/dinding kamar menjadi latar krem-putih polos (`#F6F3EC`) bebas furnitur/garis ukur, menetapkan skala tinggi **Kaka 165 cm vs Moe 170 cm**, membuat 1 plate perbandingan tinggi berdua, dan mengisi **`Setelan agen` -> `Memori`** agar Agen Flow konsisten.
+- **Fitur diuji:** `Mode: Gambar` (`🍌 Nano Banana 2.1` `Sedang`, `9:16`, `x2`), `Agen Flow` -> `Setelan agen` (`Default gambar/video 9:16`, `Konfirmasi Selalu`, 4 kartu `Memori` + multi-referensi `+ Tambahkan referensi` + persistensi setelah tutup-buka panel).
+- **Kredit sebelum / sesudah:** **1.050 / 1.050** (0 kredit terpakai untuk seluruh 4 run / 8 gambar + konfigurasi `Memori`).
+
+### Hasil Tiap Sub-Run (`9:16`, `Nano Banana 2.1`, 0 kredit)
+
+| Sub-Run | Referensi | Output Terpilih & File Lokal | Evaluasi Konkret |
+|---|---|---|---|
+| **2B-1 — Kaka 165 cm Loose** | `STY-004` (style only; larang ruangan) | `CHR-KAKA-01_Clean_LooseHair` (`assets/02-characters/CHR-KAKA-01_Clean_LooseHair.png`) | **LOLOS.** Latar `#F6F3EC` bersih total (0 meja/ubin/garis), proporsi ringkas 165 cm dengan headroom lega, rambut keriting sebahu, 100% faceless 180°. |
+| **2B-2 — Kaka 165 cm Tied** | **Hanya `CHR-KAKA-01_Clean_LooseHair`** (tanpa `STY-004`) | `CHR-KAKA-02_Clean_TiedHair` (`assets/02-characters/CHR-KAKA-02_Clean_TiedHair.png`) | **LOLOS SEMPURNA.** Skala, lipatan baju, jeans, sandal, posisi berdiri, dan latar polos identik 1:1 dengan `CHR-KAKA-01` — hanya rambut yang berubah jadi cepol rendah dengan helaian keriting di tengkuk. 100% faceless. |
+| **2B-3 — Moe 170 cm Stylish/Gaul** | `STY-004` (style only; larang ruangan) | `CHR-MOE-01_Clean_StylishGaul` (`assets/02-characters/CHR-MOE-01_Clean_StylishGaul.png`) | **LOLOS.** Latar polos bersih (0 furnitur/garis), undercut fade rapi + rambut atas bervolume stylish, kemeja oxford slate-blue lengan digulung, jam tangan kiri, chinos navy slim, sneakers gelap sol putih. 100% faceless 180°. |
+| **2B-4 — Duo Height Plate (165 vs 170)** | `CHR-KAKA-01_Clean_LooseHair` + `CHR-MOE-01_Clean_StylishGaul` | `CHR-DUO-HEIGHT_Kaka165_Moe170` (`assets/02-characters/CHR-DUO-HEIGHT_Kaka165_Moe170.png`) | **LOLOS.** Output 2 dipilih karena selisih tinggi paling akurat (~5 cm, puncak kepala Kaka sejajar telinga/belakang kepala Moe — Output 1 terlalu ekstrem ~15 cm). 0 trait bleeding, 0 garis ukur/teks, 100% faceless. |
+
+### Konfigurasi `Setelan agen` & `Memori` (Terverifikasi Tersimpan)
+- `Konfirmasi sebelum membuat`: **`Selalu`** (aman dari potong kredit video otomatis).
+- `Default gambar`: `🍌 Nano Banana 2.1`, **`9:16`**, `2 output`.
+- `Default video`: `Omni 1.2 Flash`, **`9:16`**, `1 output`.
+- **4 kartu `Memori` aktif (`Gunakan memori` ON):** `Visual Style — Warm Sunlit 90s Cel` (1 ref), `Aturan Faceless 180° Ketat` (0 ref), `Karakter: Kaka (165 cm, MC)` (2 ref), `Karakter: Moe (170 cm, Adik)` (2 ref). Backup lengkap di [FLOW_MEMORY_BACKUP.md](FLOW_MEMORY_BACKUP.md).
+
+### Pelajaran
+- Untuk variasi karakter (`CHR-KAKA-01` -> `CHR-KAKA-02`), melampirkan **hanya karakter master tanpa `STY-004`** menghasilkan konsistensi pose/proporsi nyaris 1:1 tanpa risiko ruangan ikut terbawa.
+- Satu kartu `Memori` di `Agen Flow` mendukung **multi-referensi gambar** dan bertahan setelah panel ditutup/dibuka ulang, namun **hanya berlaku per project dan khusus `Agen Flow`** (saat pindah ke Akun 2 tgl 5 Des harus di-input ulang dari `FLOW_MEMORY_BACKUP.md`).
+- **Berikutnya:** **EXP-003 — Master Environment Pack (0 kredit)** untuk latar era 2010–2014 Cileungsi–Bekasi.
+
 ## Rencana (belum dijalankan)
 
 | ID | Tes | Mode | Estimasi kredit |
@@ -93,6 +120,7 @@ Saldo awal: **1.050 kredit** (2026-12-02 15:16 WIB)
 | EXP-001 | Gaya: 2–3 varian Analog 90s Cel | Gambar, Nano Banana Pro vs 2.1 | 0 (SELESAI) |
 | EXP-001B | Penggantian style plate murni tanpa karakter (`STY-004`) | Gambar, Nano Banana 2.1 | 0 (SELESAI) |
 | EXP-002 | Karakter Kaka & Moe: Strict 180° Faceless Pack + Uji Konsistensi Berdua | Gambar, Nano Banana 2.1 | 0 (SELESAI) |
+| EXP-002B | Master karakter latar polos (Kaka 165 cm / Moe 170 cm), duo scale plate, & setup `Memori` Flow | Gambar + Setelan agen | 0 (SELESAI) |
 | EXP-003 | Lokasi: meja kerja + teras, 3 sudut kamera per lokasi | Gambar | 0 |
 | EXP-004 | Gambar → video: 1 frame awal | Video Frame, Omni 1.2 Flash **360p** 8 dtk | 8 |
 | EXP-005 | Bandingkan model video, prompt sama | Veo 3.1 Lite vs Omni 1.2 720p | 10 + 24 |

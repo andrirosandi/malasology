@@ -60,7 +60,7 @@ Rasio video: 16:9, 9:16 saja · Resolusi (Omni): 360p, 720p · Output: x1–x4
 | 14 | Organisasi aset | **VERIFIED** | `Semua media`, `Karakter`, `Adegan`, `Koleksi` (tambah aset ke koleksi via **drag-and-drop** kartu ke kartu koleksi), `Alat`, `Sampah` (soft-trash recoverable), `Favorit`, `Ganti nama`, `Tetapkan sampul project` |
 | 15 | Export / download | AVAILABLE | `Download project`, `Download adegan`, dan **per aset**: `Download` di menu kartu & `Download media` di viewer edit |
 | 16 | Kredit & batas | AVAILABLE | biaya tampil sebelum generate ("Pembuatan akan menggunakan N kredit") |
-| — | Flow Agent (chat) | AVAILABLE | panel `Agen Flow`, setelan `Konfirmasi sebelum membuat` (Selalu/Jangan pernah), `Memori` |
+| — | Flow Agent (chat) | **VERIFIED** (`Setelan agen` & `Memori`) | panel `Agen Flow`, `Setelan agen` (cakupan per project): `Konfirmasi sebelum membuat` (`Selalu` / `Jangan pernah`), `Default gambar` & `Default video` (`9:16`), **`Memori`** (`+ Tambah baru`, judul + deskripsi + **`+ Tambahkan referensi` multi-gambar per kartu** + toggle `Gunakan memori` per kartu — terverifikasi tersimpan permanen) |
 | — | Alat kustom | AVAILABLE | `/create-tool`: "pembuatan alat tidak memerlukan poin AI". Preset Filter gambar, Transformasi gaya, Pengatur kecepatan video |
 | — | Avatar | AVAILABLE | `Buat avatar` di setelan akun (tidak relevan untuk faceless) |
 | — | Watermark terlihat | AVAILABLE | switch `Penambahan watermark yang terlihat` = off |
