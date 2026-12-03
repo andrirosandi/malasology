@@ -58,18 +58,22 @@ Semua aset dibuat di **Google Flow** lalu diunduh ke lokal agar bisa dipakai ula
 | ENV-TERAS-01_v2_PorchWide | Teras & halaman depan rumah Cileungsi realistis (kursi rotan + meja kecil mepet dinding, rak sandal, keset, meteran PLN, motor bebek, pagar besi, gang) | Pagi hangat 90s cel, nol meja belajar/laptop | **APPROVED** (di `03 Environments` Flow) | `assets/03-environments/ENV-TERAS-01_v2_PorchWide.jpg` |
 | ENV-TERAS-02_v2_GateYard | Halaman depan menghadap pagar besi, motor bebek plat polos, & gang perumahan | Konsistensi 1:1 dengan `ENV-TERAS-01_v2` | **APPROVED** (di `03 Environments` Flow) | `assets/03-environments/ENV-TERAS-02_v2_GateYard.jpg` |
 | ENV-TERAS-01/02/03 (v1) | Teras lama dengan meja belajar & laptop di teras | Pagi hangat 90s cel | **REJECTED** *(tidak realistis: meja belajar/laptop tidak ditaruh di teras terbuka)* | `assets/06-experiments/exp-003-rejected-porch-desk/` |
-| ENV-KAMAR-01_Desk | Kamar / meja belajar Kaka di rumah ortu (Cileungsi) | Pagi hangat 90s cel (menggunakan `STY-004` sebagai base plate) + opsi malam lampu meja | **BASE APPROVED** (`STY-004`) | `assets/01-style/STY-004_2.1_PureStyle_90sCel.png` |
+| ENV-KAMAR-01_Desk | Kamar Kaka & Moe / meja belajar Kaka di Rumah 8 (`6×14 m`, jendela Timur) | Pagi hangat 90s cel (menggunakan `STY-004` sebagai base plate) + opsi malam lampu meja | **BASE APPROVED** (`STY-004`) | `assets/01-style/STY-004_2.1_PureStyle_90sCel.png` |
 | ENV-ROAD-COMMUTE | Jalanan Cileungsi–Bekasi | Pagi/sore, motor, suasana pinggiran Jabodetabek | PENDING | — |
-| ENV-SHOP-COUNTER | Ruko ATK & fotokopi Moe (area depan kawasan) | Etalase kaca, rak ATK, mesin fotokopi/print | PENDING | — |
+| ENV-SHOP-COUNTER | Ruko 2 — ATK & Fotokopi Moe (area depan kawasan, sebelah Ruko 1 Swalayan) | Etalase kaca, rak ATK, mesin fotokopi/print | PENDING | — |
 | ENV-CAMPUS-BEKASI | Area kampus / parkiran / kantin Bekasi | Siang/sore hangat | PENDING | — |
 
-## 4. Site Maps (Denah Kawasan 2D) & Test Outputs
+## 4. Site Maps (Denah Kawasan 2D), Floorplan Rumah 8, & Test Outputs
 
 | ID | Deskripsi | Model / Mode | Status | File Lokal |
 |---|---|---|---|---|
+| MAP-2D-V3_Final_Plus8Houses_90sCel | Denah kawasan 2D final gaya **90s Cel** (Utara = Atas, `+` buntu, Masjid 2 pintu Utara & Timur, 4 Ruko, **8 rumah dalam 4 pasang kopel mirror**, Taman pepohonan alami) | Gambar, Nano Banana 2.1 (Tinggi), 1:1 (ref: `BLUEPRINT_Neighborhood_8Houses`) | **APPROVED (FINAL 90s CEL)** | `assets/06-experiments/map-2d/MAP-2D-V3_Final_Plus8Houses_90sCel.jpg` |
+| HOUSE-8_Floorplan_6x14_90sCel | Denah interior **Rumah 8 (`6×14 m`, 2 kamar + lorong samping `0,75 m`, Kaka & Moe di Ruang Tamu/Keluarga)** gaya **90s Cel** tanpa furnitur & 0 teks | Gambar, Nano Banana 2.1 (Tinggi), 9:16 (ref: `BLUEPRINT_House8_6x14`) | **APPROVED (FINAL 90s CEL)** | `assets/06-experiments/map-2d/HOUSE-8_Floorplan_6x14_90sCel.jpg` |
+| BLUEPRINT_Neighborhood_8Houses | Blueprint vektor presisi skala meter (`1:1`) kawasan 8 rumah kopel mirror | SVG + PNG lokal | **APPROVED (MASTER BLUEPRINT)** | `assets/06-experiments/map-2d/BLUEPRINT_Neighborhood_8Houses.png` |
+| BLUEPRINT_House8_6x14 | Blueprint vektor presisi berlabel (`6×14 m`, 2 kamar, pintu pojok Cuci, pagar Parkir) | SVG + PNG lokal | **APPROVED (MASTER BLUEPRINT)** | `assets/06-experiments/map-2d/BLUEPRINT_House8_6x14.png` |
 | MAP-2D-ALT-A_LShape | Denah 2D tampak atas Alternatif A (Jalan L + 4 ruko depan + masjid + lapangan) | Gambar, Nano Banana 2.1 (Tinggi), 1:1 | **ARCHIVED (Tahap 1)** | `assets/06-experiments/map-2d/MAP-2D-ALT-A_LShape.jpg` |
 | MAP-2D-ALT-B_Loop | Denah 2D tampak atas Alternatif B (Loop asimetris) | Gambar, Nano Banana 2.1 (Tinggi), 1:1 | **ARCHIVED (Tahap 1)** | `assets/06-experiments/map-2d/MAP-2D-ALT-B_Loop.jpg` |
-| MAP-2D-V2_8Houses_DeadEnd | Denah 2D revisi Tahap 2 (`Ruko 1-4 -> Gate -> Masjid`, lapangan belakang masjid, jalan belok kiri mentok jalan buntu) | Gambar, Nano Banana 2.1 (Tinggi), 1:1 | **REVIEW TAHAP 2** *(9 rumah tergambar vs target 8; masjid agak besar)* | `assets/06-experiments/map-2d/MAP-2D-V2_8Houses_DeadEnd.jpg` |
+| MAP-2D-V2_8Houses_DeadEnd | Denah 2D revisi Tahap 2 (digantikan oleh `MAP-2D-V3_Final_Plus8Houses`) | Gambar, Nano Banana 2.1 (Tinggi), 1:1 | **ARCHIVED (Tahap 2)** | `assets/06-experiments/map-2d/MAP-2D-V2_8Houses_DeadEnd.jpg` |
 | EXP-004_TerasWide_Omni360p | Klip tes video pertama (`8 dtk`, `360p`, `8 kredit`, dari `ENV-TERAS-01_WideOut` v1) | Video Frame, Omni 1.2 Flash | **TEST OUTPUT** | `assets/06-experiments/exp-004/EXP-004_TerasWide_Omni360p.mp4` |
 
 ## 5. Master Plates / Reusable B-Roll / Approved Outputs

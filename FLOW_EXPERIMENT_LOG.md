@@ -169,7 +169,20 @@ Saldo awal: **1.050 kredit** (2026-12-02 15:16 WIB)
   - `assets/06-experiments/map-2d/MAP-2D-V2_8Houses_DeadEnd.jpg` (Revisi Tahap 2 sesuai arahan user: depan `4 Ruko -> Gate -> Masjid`, `Lapangan` di belakang masjid, jalan belok kiri ke `Jalan Buntu`, target `8 rumah` dengan `R5` dihapus)
 - **Hasil & Evaluasi Jujur (`MAP-2D-V2_8Houses_DeadEnd.jpg`):**
   - Urutan depan (`4 ruko` + parkir → `Gate` → `Masjid`), `Lapangan` di belakang masjid, jalan belok kiri ke `Jalan Buntu` di lahan kosong, serta kebersihan (`0` manusia, `0` hewan, `0` kendaraan, `0` teks) **sudah tepat**.
-  - **Catatan minor:** Masih ter-generate **9 rumah** (`4` utara + `4` selatan + `1` unit cokelat menghadap jalan masuk di bawah rumah sudut oranye) vs target **8 rumah**, dan ukuran atap masjid sedikit besar. Menunggu keputusan user: poles 1x lagi ke tepat 8 rumah atau lanjut Tahap 3 (visualisasi 3D).
+  - **Catatan minor:** Masih ter-generate **9 rumah** vs target **8 rumah**, atap belum seragam, dan masjid agak besar → disempurnakan di `EXP-MAP-2D-V3`.
+
+## EXP-MAP-2D-V3 — Finalisasi Denah Kawasan (`+` Buntu, 8 Rumah Seragam) & Layout Rumah 8 (`6×14 m`)
+- **Tanggal:** 2026-12-03 12:52–13:12 WIB
+- **Project Flow:** `Content Lab — Master Assets`
+- **Tujuan:** Mengunci denah 2D kawasan sesuai sketsa grid user (Utara = Atas, jalan `+` buntu, Masjid kiri-atas + 4 Ruko kanan-atas, **tepat 8 rumah** dengan **atap genteng developer seragam**, 4 kavling tak terjual/Taman kanan-bawah) serta membuat denah interior cutaway **Rumah 8 (`6×14 m`, 1 lantai, 3 kamar, Kaka & Moe sekamar)**.
+- **Model & Mode:** `Mode: Gambar`, `🍌 Nano Banana 2.1` (`Tingkat penalaran: Tinggi`), `x2`, 0 referensi (`1:1` untuk peta kawasan, `9:16` memanjang untuk floorplan `6×14 m`).
+- **Kredit sebelum / sesudah:** **1.042 / 1.042** (`0 kredit` terpakai di seluruh 4 run).
+- **Iterasi & Pelajaran Penting:**
+  - Run A1 (`1:1`) menghasilkan 10 rumah (blok kiri-bawah tergambar 2 baris) dan Run B1 (`1:1`) membuat rumah terlihat kotak — diperbaiki di Run A2 (memaksa 1 baris saja di kiri-bawah) dan Run B2 (ganti rasio ke **`9:16`** untuk proporsi `6×14 m` memanjang).
+- **File lokal terpilih (diinspeksi langsung):**
+  - `assets/06-experiments/map-2d/BLUEPRINT_Neighborhood_8Houses.png` & `BLUEPRINT_House8_6x14.png` — Blueprint vektor presisi skala meter (`SVG` + `PNG`) dibuat lokal sebelum di-upload ke Flow sebagai referensi.
+  - `assets/06-experiments/map-2d/MAP-2D-V3_Final_Plus8Houses_90sCel.jpg` — **APPROVED (90s Cel):** Tepat **8 rumah** dalam **4 pasang kopel mirror (`1–2`, `3–4`, `5–6`, `7–8`)** dengan atap genteng seragam & lorong samping `0,75 m`, jalan `+` buntu, Masjid kiri-atas **2 pintu (Utara & Timur)**, 4 Ruko kanan-atas, Taman alami (pepohonan organik, rumput, jalan setapak, bangku kayu), 0 teks/orang/kendaraan.
+  - `assets/06-experiments/map-2d/HOUSE-8_Floorplan_6x14_90sCel.jpg` — **APPROVED (90s Cel):** Proporsi `6×14 m` (`9:16`) gaya 90s Cel tanpa furnitur & 0 teks; lorong samping `0,75 m` dengan batu pijakan & tanaman, 2 kamar (Kamar Ortu & Kamar Caca), KM/WC, Area Cuci berpintu pojok ke lorong samping & los tanpa pintu ke Dapur, serta Ruang Tamu + Keluarga los (tempat tidur & aktivitas Kaka & Moe).
 
 ## Rencana (belum dijalankan)
 

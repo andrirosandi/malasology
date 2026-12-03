@@ -47,6 +47,12 @@ Dokumen induk dunia fiksi bersama (**Hybrid Universe — Pendekatan C**) berdasa
 - **Visual Anchor (Terverifikasi `EXP-002B`):** Tinggi **170 cm** (~5 cm lebih tinggi dari Kaka), kurus, postur tegap percaya diri, **rambut pendek rapi & stylish/gaul** (*tapered undercut fade* modern dengan rambut atas bervolume tertata), kemeja oxford *slate-blue* pas badan lengan panjang digulung ke lengan bawah, jam tangan kiri, chinos *dark navy* slim, sneakers *low-top* gelap.
   - Aset master: [`CHR-MOE-01_Clean_StylishGaul.png`](assets/02-characters/CHR-MOE-01_Clean_StylishGaul.png) & [`CHR-DUO-HEIGHT_Kaka165_Moe170.png`](assets/02-characters/CHR-DUO-HEIGHT_Kaka165_Moe170.png).
 
+### Aturan Dinamika Kaka & Moe (Dikonfirmasi User — Aimem `031a7481`, 2026-12-02)
+- Kaka dan Moe **tidak diadu secara langsung dan tidak dibuat bertengkar/berantem**; mereka saling melengkapi dan **satu tim melawan masalahnya**.
+- Humor dan konflik datang dari **alat, benda, dan situasi** (bukan pertengkaran antar karakter).
+- **Kaka** adalah tokoh utama dari ide-idenya: saat ide "malas cerdas" Kaka berhasil, Kaka yang mendapat kredit/kemenangan.
+- **Moe** berperan sebagai pendamping yang rapi dan praktis (mengukur, menyiapkan bahan, membantu); boleh geleng-geleng atau tersenyum pasrah, tetapi tidak menyalahkan atau meremehkan Kaka. Kemenangan dan kegagalan menjadi milik berdua.
+
 ### Anggota Keluarga Lain (Hard Canon / Placeholder)
 - **Caca (Kakak Laki-Laki Ke-1):** Usia kepala empat, berkebutuhan khusus (keterbatasan intelektual dan kesulitan berjalan; riwayat persalinan vakum dicatat sebagai latar keluarga). Rambut sangat pendek (~1 cm), ukuran kepala relatif sedikit lebih kecil secara halus dan proporsional. Rutinitas ke masjid pada Subuh, Magrib, dan Isya; spontan dan suka bercanda hangat dengan saudara. **Aturan penggambaran:** selalu hangat dan bermartabat; keterbatasan fisik/intelektual tidak boleh dijadikan bahan lelucon atau satu-satunya identitas. *(Aset visual belum dibuat.)*
 - **Teteh (Kakak Perempuan Ke-2):** Sudah menikah dan tinggal di luar kota, lebih dewasa/matang, tubuh lebih padat/kompak namun proporsional. Hadir dalam momen kunjungan, telepon, atau acara keluarga. *(Aset visual belum dibuat.)*
@@ -57,10 +63,10 @@ Dokumen induk dunia fiksi bersama (**Hybrid Universe — Pendekatan C**) berdasa
 
 ## 4. Location Bible
 
-Lokasi disiapkan agar **berulang (*reusable*)** sehingga penonton langsung mengenali ruang tempat cerita berlangsung tanpa perlu penjelasan berulang. Tata ruang, 4 bangunan tetangga dalam jarak pandang, posisi masjid, dan denah rumah 8×14 m dirinci di [WORLD_MAP.md](WORLD_MAP.md).
+Lokasi disiapkan agar **berulang (*reusable*)** sehingga penonton langsung mengenali ruang tempat cerita berlangsung tanpa perlu penjelasan berulang. Tata ruang kawasan (Utara = Atas, jalan `+` buntu, 8 rumah seragam, Masjid, 4 Ruko depan, Taman 4 kavling tak terjual) dan denah **Rumah 8 (`6×14 m`, 1 lantai, 3 kamar)** dirinci di [WORLD_MAP.md](WORLD_MAP.md).
 
-1. **Rumah Orang Tua & Teras (Cileungsi, Kavling 8×14 m):** Kamar Kaka dengan meja belajar (`STY-004` / `ENV-KAMAR-01_Desk`) dan teras keramik realistis menghadap carport, pagar besi, 4 rumah tetangga, serta gang perumahan berkabel tiang PLN (`ENV-TERAS-01_v2_PorchWide`, `ENV-TERAS-02_v2_GateYard`). *(Laptop/meja belajar hanya di dalam kamar, dilarang di teras.)*
-2. **Konter HP (Era 2010–2014 -> Berkembang):** Lokasi sejarah kerja sama Kaka & Moe (shift jaga, buku catatan, laci kas, dan kelak berkembang ke ATK/fotokopi/warung).
+1. **Rumah Orang Tua & Teras — Rumah 8 (Cileungsi, Kavling `6×14 m`, *hook* Timur):** 1 lantai, **2 kamar tidur** (Kamar Ortu & Kamar Caca) + **Lorong Samping `0,75 m`** di kiri, sementara **Kaka & Moe tidur di Ruang Tamu + Keluarga los (`2,7×6,0 m`)** dengan meja belajar `STY-004` / `ENV-KAMAR-01_Desk` di bawah jendela Timur; teras keramik realistis menghadap Utara ke Rumah 2 & 1, pagar besi, serta gang perumahan berkabel tiang PLN (`ENV-TERAS-01_v2_PorchWide`, `ENV-TERAS-02_v2_GateYard`). *(Laptop/meja belajar hanya di dalam Ruang Keluarga/ruang dalam, dilarang di teras.)*
+2. **Ruko 2 — ATK & Fotokopi Moe (Area Depan Kawasan):** Sebelah Ruko 1 (Mini Swalayan); Ruko 3 & 4 belum diisi/disebut. *(Menggantikan konsep konter HP sebagai fiksionalisasi utama usaha Moe.)*
 3. **Jalanan Cileungsi–Bekasi & Kampus Bekasi:** Jalur komuter motor dan lingkungan kuliah Kaka.
 4. **Kantor IT / Ruang Kerja Modern:** Latar fase kerja Kaka dan potensi titik singgung dengan dunia profesional/MEKA.
 

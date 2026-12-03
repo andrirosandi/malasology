@@ -24,6 +24,7 @@ Strategi: **berurutan** (Akun 1 selesai 5 Des -> pindah Akun 2 tgl 5–9 Des -> 
 | 2026-12-03 | Akun 1 | `EXP-004` (Tes video 1 frame) | Video Frame `Omni 1.2 Flash 360p 8 dtk` | **8** | 1.050 | **1.042** | `EXP-004_TerasWide_Omni360p.mp4` |
 | 2026-12-03 | Akun 1 | `EXP-003R` (Teras v2 realistis) | Gambar `Nano Banana 2.1` (2 run) | 0 | 1.042 | 1.042 | `ENV-TERAS-01_v2` & `02_v2` |
 | 2026-12-03 | Akun 1 | `EXP-MAP-2D` (Denah kawasan 2D) | Gambar `Nano Banana 2.1` (`Tinggi`, `1:1`) | 0 | 1.042 | 1.042 | `ALT-A`, `ALT-B`, `V2_8Houses_DeadEnd` |
+| 2026-12-03 | Akun 1 | `EXP-MAP-2D-V3` (Denah final + Rumah 8) | Gambar `Nano Banana 2.1` (`Tinggi`, `1:1` & `9:16`, 4 run) | 0 | 1.042 | 1.042 | `MAP-2D-V3_Final_Plus8Houses` & `HOUSE-8_Floorplan_6x14` |
 
 ## Tarif dari UI (2026-12-02)
 
