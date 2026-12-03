@@ -184,6 +184,19 @@ Saldo awal: **1.050 kredit** (2026-12-02 15:16 WIB)
   - `assets/06-experiments/map-2d/MAP-2D-V3_Final_Plus8Houses_90sCel.jpg` — **APPROVED (90s Cel):** Tepat **8 rumah** dalam **4 pasang kopel mirror (`1–2`, `3–4`, `5–6`, `7–8`)** dengan atap genteng seragam & lorong samping `0,75 m`, jalan `+` buntu, Masjid kiri-atas **2 pintu (Utara & Timur)**, 4 Ruko kanan-atas, Taman alami (pepohonan organik, rumput, jalan setapak, bangku kayu), 0 teks/orang/kendaraan.
   - `assets/06-experiments/map-2d/HOUSE-8_Floorplan_6x14_90sCel.jpg` — **APPROVED (90s Cel):** Proporsi `6×14 m` (`9:16`) gaya 90s Cel tanpa furnitur & 0 teks; lorong samping `0,75 m` dengan batu pijakan & tanaman, 2 kamar (Kamar Ortu & Kamar Caca), KM/WC, Area Cuci berpintu pojok ke lorong samping & los tanpa pintu ke Dapur, serta Ruang Tamu + Keluarga los (tempat tidur & aktivitas Kaka & Moe).
 
+## EXP-ENV-V3 — Environment Asset Pack Akurat Sesuai `MAP-2D-V3` & `HOUSE-8`
+- **Tanggal:** 2026-12-03 22:41–23:27 WIB
+- **Kredit sebelum / sesudah:** **1.042 / 1.042** (`0 kredit` Flow terpakai).
+- **Temuan Kritis (Audit Pekerjaan Flow Batch 1):**
+  - Meng-generate environment kompleks langsung dari teks di Google Flow merusak konsistensi spasial: `ENV-R8-TERAS_Hook` v1 salah menaruh pintu di dinding kiri & jalan menyamping ke kanan; `ENV-R8-RUANGKELUARGA_Desk` v1 membuat sekat dinding palsu; `ENV-KOMPLEK-PEREMPATAN` v1 menaruh deretan Ruko melintang menutup ujung jalan keluar (padahal seharusnya jalan lurus terbuka ke Jalan Utama dengan Masjid di kiri & Ruko di kanan). Ketiganya ditolak dan diarsipkan ke `assets/06-experiments/exp-env-flow-rejected/`.
+  - Sebaliknya, 3 aset Batch 2 dari Flow (`ENV-TAMAN-Buntu`, `ENV-MASJID-Komplek`, dan `ENV-RUKO-ATK_Moe` yang sudah di-flip horizontal agar Ruko 1 Swalayan di kanan/Barat & Ruko 3 tutup di kiri/Timur) akurat dan dipertahankan.
+- **Solusi Presisi (Blockout 3D dari SVG Blueprint → `image-generator` gaya `STY-004`):**
+  - Dibuat proyektor perspektif 3D matematis langsung dari koordinat meter `BLUEPRINT_Neighborhood_8Houses.svg` & `BLUEPRINT_House8_6x14.svg`, lalu dirender ke gaya `STY-004` via `image-generator`:
+    1. `assets/03-environments/ENV-R8-TERAS_Hook.jpg` — 0 pintu di dinding kiri, rak sandal, motor bebek plat polos, seberang Rumah 2 + puncak atap hijau Masjid, kanan terbuka ke jalan vertikal & Ruko 1/Rumah 3.
+    2. `assets/03-environments/ENV-R8-RUANGKELUARGA_Desk.jpg` — ruang LOS lurus tanpa sekat tembus Dapur di belakang; 2 jendela Timur + meja Kaka + kasur lipat di kiri; sofa + pintu Kamar Caca → KM/WC → lorong terbuka Area Cuci di kanan.
+    3. `assets/03-environments/ENV-KOMPLEK-PEREMPATAN.jpg` — jalan lurus **terbuka** tembus Jalan Utama (nol Ruko menutup jalan); kiri Rumah 2 + Masjid atap limas hijau; kanan pojok Taman + Rumah 3 + Ruko 1 di depan-kanan.
+- **Berikutnya:** Upload 3 aset `v2` + `ENV-RUKO-ATK_Moe` (flipped) ke koleksi `03 Environments` di Flow (dan bersihkan 3 versi lama yang salah), buat **Master Plates Teaser #1**, lalu mulai **produksi video 720p**.
+
 ## Rencana (belum dijalankan)
 
 | ID | Tes | Mode | Estimasi kredit |

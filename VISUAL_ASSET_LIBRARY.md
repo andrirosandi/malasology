@@ -1,4 +1,4 @@
-# VISUAL_ASSET_LIBRARY.md
+﻿# VISUAL_ASSET_LIBRARY.md
 
 Indeks aset visual Content Lab (era kuliah 2010–2014, latar Cileungsi–Bekasi, gaya Analog 90s Cel Animation / Warm Sunlit 35mm).
 Semua aset dibuat di **Google Flow** lalu diunduh ke lokal agar bisa dipakai ulang di Akun 2 & 3 serta DaVinci Resolve.
@@ -51,16 +51,20 @@ Semua aset dibuat di **Google Flow** lalu diunduh ke lokal agar bisa dipakai ula
 | CHR-DUO-HEIGHT_Kaka165_Moe170 | Kaka (kiri, 165 cm) vs Moe (kanan, 170 cm) berdiri sejajar di latar polos tanpa garis ukur | **APPROVED** | `assets/02-characters/CHR-DUO-HEIGHT_Kaka165_Moe170.png` |
 | TEST-002_KakaMoe_Porch_v2 | Kaka & Moe berdampingan di teras rumah Cileungsi sore hari (uji 3 referensi) | **APPROVED (TEST)** | `assets/06-experiments/exp-002/step_309_shot_2_exp002_2dv2_out1.png` |
 
-## 3. Environment References (Latar Cileungsi & Bekasi, 2010–2014)
+## 3. Environment References (Latar Komplek 8 Rumah & Rumah 8 `6×14 m`, 2010–2014)
 
 | ID | Lokasi | Suasana / Pencahayaan | Status | File Lokal |
 |---|---|---|---|---|
-| ENV-TERAS-01_v2_PorchWide | Teras & halaman depan rumah Cileungsi realistis (kursi rotan + meja kecil mepet dinding, rak sandal, keset, meteran PLN, motor bebek, pagar besi, gang) | Pagi hangat 90s cel, nol meja belajar/laptop | **APPROVED** (di `03 Environments` Flow) | `assets/03-environments/ENV-TERAS-01_v2_PorchWide.jpg` |
-| ENV-TERAS-02_v2_GateYard | Halaman depan menghadap pagar besi, motor bebek plat polos, & gang perumahan | Konsistensi 1:1 dengan `ENV-TERAS-01_v2` | **APPROVED** (di `03 Environments` Flow) | `assets/03-environments/ENV-TERAS-02_v2_GateYard.jpg` |
-| ENV-TERAS-01/02/03 (v1) | Teras lama dengan meja belajar & laptop di teras | Pagi hangat 90s cel | **REJECTED** *(tidak realistis: meja belajar/laptop tidak ditaruh di teras terbuka)* | `assets/06-experiments/exp-003-rejected-porch-desk/` |
-| ENV-KAMAR-01_Desk | Kamar Kaka & Moe / meja belajar Kaka di Rumah 8 (`6×14 m`, jendela Timur) | Pagi hangat 90s cel (menggunakan `STY-004` sebagai base plate) + opsi malam lampu meja | **BASE APPROVED** (`STY-004`) | `assets/01-style/STY-004_2.1_PureStyle_90sCel.png` |
+| **ENV-R8-TERAS_Hook** | Teras & carport Rumah 8 (*hook*, hadap Utara ke Rumah 2 & ujung atap Masjid; sisi kanan terbuka ke jalan vertikal & Ruko 1/Rumah 3; 0 pintu di dinding kiri) | Pagi Timur 90s cel (blockout 3D presisi + `image-generator` gaya `STY-004`, siap upload ke Flow) | **REJECTED (user: tidak sesuai denah)** | `assets/03-environments/ENV-R8-TERAS_Hook.jpg` |
+| **ENV-R8-RUANGKELUARGA_Desk** | Ruang Tamu + Keluarga LOS Rumah 8 (`2,7×6 m` tembus Dapur; meja Kaka & kasur lipat di sisi kiri jendela Timur; pintu Kamar Caca → KM/WC → lorong terbuka Area Cuci di kanan) | Pagi Timur 90s cel (blockout 3D presisi + `image-generator` gaya `STY-004`, siap upload ke Flow) | **REJECTED (user: tidak sesuai denah)** | `assets/03-environments/ENV-R8-RUANGKELUARGA_Desk.jpg` |
+| **ENV-KOMPLEK-PEREMPATAN** | Perempatan `+` komplek hadap Utara lurus tembus Jalan Utama (Masjid depan-kiri, Ruko 1–4 depan-kanan, Rumah 2 & 3 hadap Selatan) | Pagi Timur 90s cel (blockout 3D presisi + `image-generator` gaya `STY-004`, siap upload ke Flow) | **REJECTED (user: tidak sesuai denah)** | `assets/03-environments/ENV-KOMPLEK-PEREMPATAN.jpg` |
+| **ENV-RUKO-ATK_Moe** | Fasad Ruko 2 (ATK & Fotokopi Moe, Ruko 1 Swalayan di kanan/Barat, Ruko 3 rolling door tutup di kiri/Timur — sudah di-flip sesuai `MAP-2D-V3`) | Pagi hangat 90s cel, papan nama polos | **UNVERIFIED** *(belum dicek user terhadap denah)* | `assets/03-environments/ENV-RUKO-ATK_Moe.jpg` |
+| **ENV-MASJID-Komplek** | Sisi Timur Masjid Komplek (atap limas hijau 2 tingkat, serambi + sandal, tempat wudu, halaman rumput) | Pagi hangat 90s cel | **APPROVED** *(di `03 Environments` Flow)* | `assets/03-environments/ENV-MASJID-Komplek.jpg` |
+| **ENV-TAMAN-Buntu** | Jalan buntu Timur & Taman warga (4 kavling tak terjual: rumput alami, pohon peneduh, bangku kayu, tembok batas proyek gagal jadi) | Pagi hangat 90s cel | **APPROVED** *(di `03 Environments` Flow)* | `assets/03-environments/ENV-TAMAN-Buntu.jpg` |
+| ENV-TERAS-01_v2 / 02_v2 | Teras pre-`MAP-2D-V3` (masih ada pohon pisang & tembok tetangga di kanan) | Pagi hangat 90s cel | **SUPERSEDED** *(oleh `ENV-R8-TERAS_Hook`)* | `assets/03-environments/ENV-TERAS-01_v2_PorchWide.jpg` |
+| ENV-TERAS-01/02/03 (v1) | Teras lama dengan meja belajar & laptop di teras | Pagi hangat 90s cel | **REJECTED** *(tidak realistis)* | `assets/06-experiments/exp-003-rejected-porch-desk/` |
+| Flow Env Batch 1 (v1) | 3 env buatan langsung Flow (`R8-TERAS`, `R8-RUANGKELUARGA`, `KOMPLEK-PEREMPATAN` v1) | Pagi hangat 90s cel | **REJECTED** *(salah pintu kiri, sekat palsu, & Ruko menutup jalan keluar)* | `assets/06-experiments/exp-env-flow-rejected/` |
 | ENV-ROAD-COMMUTE | Jalanan Cileungsi–Bekasi | Pagi/sore, motor, suasana pinggiran Jabodetabek | PENDING | — |
-| ENV-SHOP-COUNTER | Ruko 2 — ATK & Fotokopi Moe (area depan kawasan, sebelah Ruko 1 Swalayan) | Etalase kaca, rak ATK, mesin fotokopi/print | PENDING | — |
 | ENV-CAMPUS-BEKASI | Area kampus / parkiran / kantin Bekasi | Siang/sore hangat | PENDING | — |
 
 ## 4. Site Maps (Denah Kawasan 2D), Floorplan Rumah 8, & Test Outputs
@@ -78,3 +82,4 @@ Semua aset dibuat di **Google Flow** lalu diunduh ke lokal agar bisa dipakai ula
 
 ## 5. Master Plates / Reusable B-Roll / Approved Outputs
 *Belum ada (Master Plates Teaser #1 & produksi klip video 720p siap dibuat setelah evaluasi denah kawasan selesai).*
+
